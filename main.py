@@ -109,7 +109,7 @@ def generate_samples(config, logger, tokenizer):
       samples = model.restore_model_and_sample(
         num_steps=config.sampling.steps)
       text_samples = model.tokenizer.batch_decode(samples)
-      model.compute_generative_perplexity(text_samples)
+# SMOKE TEST:       model.compute_generative_perplexity(text_samples)
   print('Text samples:', text_samples)
   if not config.sampling.semi_ar:
     print('Generative perplexity:',
