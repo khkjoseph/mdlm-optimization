@@ -1,0 +1,6 @@
+pruned_path: null
+sequence_length: 128
+timestep_mode: middle
+warmup: 5
+iterations: 20
+output: ${cwd:}/results/metrics/forward_benchmark.json

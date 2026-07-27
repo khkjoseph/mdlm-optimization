@@ -1,0 +1,18 @@
+# Native DIT full-model baseline. Do not use until sparsegpt_smoke passes.
+engine: native_sequential
+run_name: sparsegpt_native_full_30
+output_dir: ${cwd:}/results/checkpoints
+sparsity: 0.30
+prunen: 0
+prunem: 0
+blocksize: 128
+percdamp: 0.01
+calibration_batches: 8
+sequence_length: 256
+timestep_mode: uniform
+fixed_t: null
+target_names: [attn_qkv, attn_out, mlp.0, mlp.2]
+max_blocks: null
+generic_include_regex: '.*'
+generic_exclude_regex: '(output|lm_head|embed|adaLN|sigma)'
+generic_max_layers: 1

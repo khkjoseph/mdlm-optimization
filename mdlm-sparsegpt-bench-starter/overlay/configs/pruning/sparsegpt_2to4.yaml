@@ -1,0 +1,19 @@
+# Semi-structured 2:4 mask. This creates the mask; accelerated kernels are a
+# separate systems step and are not enabled by this config.
+engine: native_sequential
+run_name: sparsegpt_native_2to4
+output_dir: ${cwd:}/results/checkpoints
+sparsity: 0.50
+prunen: 2
+prunem: 4
+blocksize: 128
+percdamp: 0.01
+calibration_batches: 8
+sequence_length: 256
+timestep_mode: uniform
+fixed_t: null
+target_names: [attn_qkv, attn_out, mlp.0, mlp.2]
+max_blocks: null
+generic_include_regex: '.*'
+generic_exclude_regex: '(output|lm_head|embed|adaLN|sigma)'
+generic_max_layers: 1

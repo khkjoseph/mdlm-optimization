@@ -1,0 +1,19 @@
+# First integration test: one matched layer or one native block at 10% sparsity.
+engine: auto
+run_name: sparsegpt_smoke
+output_dir: ${cwd:}/results/checkpoints
+sparsity: 0.10
+prunen: 0
+prunem: 0
+blocksize: 128
+percdamp: 0.01
+calibration_batches: 2
+sequence_length: 128
+timestep_mode: uniform
+fixed_t: null
+target_names: [attn_qkv, attn_out, mlp.0, mlp.2]
+max_blocks: 1
+# Generic fallback for hf_dit. Inspect names first and narrow this regex.
+generic_include_regex: '(mlp|ffn|feed_forward).*(0|fc1)$'
+generic_exclude_regex: '(output|lm_head|embed)'
+generic_max_layers: 1
