@@ -7,6 +7,12 @@ import omegaconf
 import rich.syntax
 import rich.tree
 import torch
+from pathlib import Path
+
+print(
+    f"[DEV VERSION] Executing: {Path(__file__).resolve()}",
+    flush=True,
+)
 
 import dataloader
 import diffusion
@@ -186,7 +192,8 @@ def _train(config, logger, tokenizer):
 @hydra.main(version_base=None, config_path='configs',
             config_name='config')
 def main(config):
-  """Main entry point for training."""
+  """Main entry point for training."""\
+
   L.seed_everything(config.seed)
   _print_config(config, resolve=True, save_cfg=True)
   

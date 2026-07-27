@@ -1,0 +1,14 @@
+ M main.py
+?? __pycache__/
+?? environment_conda.txt
+?? environment_pip.txt
+?? local_setup.patch
+?? main.py.before_smoke_test
+?? models/__pycache__/
+?? outputs/
+?? repo_commit.txt
+?? reproducibility/
+?? requirements_conda_only.yam
+?? requirements_conda_only.yam.save
+?? requirements_conda_only.yaml
+?? requirements_conda_only.yaml.save
