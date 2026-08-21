@@ -98,7 +98,44 @@ def generate_samples(config, logger, tokenizer):
   model = _load_from_checkpoint(
     config=config,
     tokenizer=tokenizer)
+    
+  # =========================================================
+  # Phase 2: hidden-state drift instrumentation
+  # =========================================================
 
+  hidden_drift_collector = None
+
+  if os.environ.get(
+      "MDLM_HIDDEN_DRIFT",
+      "0"
+  ) == "1":
+
+      from scripts.hidden_drift_collector import (
+          HiddenDriftCollector
+      )
+
+      output_csv = os.environ.get(
+          "MDLM_HIDDEN_DRIFT_CSV"
+      )
+
+      if output_csv is None:
+          raise ValueError(
+              "MDLM_HIDDEN_DRIFT_CSV "
+              "must be specified when "
+              "MDLM_HIDDEN_DRIFT=1"
+          )
+
+      hidden_drift_collector = (
+          HiddenDriftCollector(
+              diffusion_model=model,
+              num_steps=
+                  config.sampling.steps,
+              output_csv=output_csv,
+          )
+      )
+
+      hidden_drift_collector.register()
+  
   model.gen_ppl_metric.reset()
 
   if config.eval.disable_ema:
@@ -225,6 +262,12 @@ def generate_samples(config, logger, tokenizer):
     "INFERENCE_METRICS_JSON="
     + json.dumps(metrics)
   )
+
+  if hidden_drift_collector is not None:
+
+    hidden_drift_collector.save()
+
+    hidden_drift_collector.remove()
 
   return text_samples
 
