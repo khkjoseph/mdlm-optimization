@@ -1,0 +1,9 @@
+- mode=ppl_eval
+- data=openwebtext-split
+- model=small
+- parameterization=subs
+- backbone=hf_dit
+- model.length=1024
+- eval.checkpoint_path=/home/khkjoseph/mdlm/checkpoints/mdlm-owt
+- eval.generate_samples=false
+- +wandb.offline=true

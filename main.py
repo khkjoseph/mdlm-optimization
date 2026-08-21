@@ -1,5 +1,8 @@
 import os
 
+import json
+import math
+import time
 import fsspec
 import hydra
 import lightning as L
@@ -91,35 +94,138 @@ def _print_batch(train_ds, valid_ds, tokenizer, k=64):
 
 def generate_samples(config, logger, tokenizer):
   logger.info('Generating samples.')
-  model = _load_from_checkpoint(config=config,
-                                tokenizer=tokenizer)
+
+  model = _load_from_checkpoint(
+    config=config,
+    tokenizer=tokenizer)
+
   model.gen_ppl_metric.reset()
+
   if config.eval.disable_ema:
     logger.info('Disabling EMA.')
     model.ema = None
+
   stride_length = config.sampling.stride_length
   num_strides = config.sampling.num_strides
+
+  sample_times = []
+  peak_gpu_mbs = []
+  text_samples = None
+
   for _ in range(config.sampling.num_sample_batches):
+
     if config.sampling.semi_ar:
-      _, intermediate_samples, _ = model.restore_model_and_semi_ar_sample(
-        stride_length=stride_length,
-        num_strides=num_strides,
-        dt=1 / config.sampling.steps)
+      if torch.cuda.is_available():
+        torch.cuda.synchronize()
+        torch.cuda.reset_peak_memory_stats()
+
+      start = time.perf_counter()
+
+      _, intermediate_samples, _ = (
+        model.restore_model_and_semi_ar_sample(
+          stride_length=stride_length,
+          num_strides=num_strides,
+          dt=1 / config.sampling.steps))
+
+      if torch.cuda.is_available():
+        torch.cuda.synchronize()
+
+      elapsed = time.perf_counter() - start
       text_samples = intermediate_samples[-1]
-      # Note: Samples generated using semi-ar method
-      # need to to be processed before computing generative perplexity
-      # since these samples contain numerous <|endoftext|> tokens
-      # and diffusion.compute_generative_perplexity() discards
-      # any text after the first EOS token.
+
     else:
+      if torch.cuda.is_available():
+        torch.cuda.synchronize()
+        torch.cuda.reset_peak_memory_stats()
+
+      start = time.perf_counter()
+
       samples = model.restore_model_and_sample(
         num_steps=config.sampling.steps)
+
+      if torch.cuda.is_available():
+        torch.cuda.synchronize()
+
+      elapsed = time.perf_counter() - start
+
       text_samples = model.tokenizer.batch_decode(samples)
-# SMOKE TEST:       model.compute_generative_perplexity(text_samples)
+
+      # Sampling timing stops BEFORE generative-PPL evaluation.
+      if torch.cuda.is_available():
+        peak_gpu_mbs.append(
+          torch.cuda.max_memory_allocated() / 1024**2
+        )
+
+      model.compute_generative_perplexity(text_samples)
+
+    sample_times.append(elapsed)
+
   print('Text samples:', text_samples)
+
+  gen_ppl_value = None
+  gen_ppl_valid = False
+
   if not config.sampling.semi_ar:
-    print('Generative perplexity:',
-          model.gen_ppl_metric.compute())
+    gen_ppl_tensor = model.gen_ppl_metric.compute()
+
+    print(
+      'Generative perplexity:',
+      gen_ppl_tensor
+    )
+
+    value = float(
+      gen_ppl_tensor.detach().cpu().item()
+    )
+
+    if math.isfinite(value):
+      gen_ppl_value = value
+      gen_ppl_valid = True
+
+  total_sample_time = sum(sample_times)
+  mean_sample_time = total_sample_time / len(sample_times)
+
+  batch_size = int(config.loader.eval_batch_size)
+  num_batches = int(config.sampling.num_sample_batches)
+  num_sequences = batch_size * num_batches
+  seq_length = int(config.model.length)
+
+  seconds_per_sequence = (
+    total_sample_time / num_sequences
+  )
+
+  tokens_per_second = (
+    num_sequences * seq_length / total_sample_time
+  )
+
+  metrics = {
+    "sampler": str(config.sampling.predictor),
+    "steps": int(config.sampling.steps),
+    "seed": int(config.seed),
+    "seq_length": seq_length,
+    "batch_size": batch_size,
+    "num_sample_batches": num_batches,
+
+    "sample_time_total_sec": total_sample_time,
+    "sample_time_mean_batch_sec": mean_sample_time,
+    "seconds_per_sequence": seconds_per_sequence,
+    "tokens_per_second": tokens_per_second,
+
+    "peak_gpu_mb": (
+      max(peak_gpu_mbs)
+      if peak_gpu_mbs
+      else None
+    ),
+
+    "gen_ppl": gen_ppl_value,
+    "gen_ppl_valid": gen_ppl_valid,
+  }
+
+  # Machine-readable line for benchmark script.
+  print(
+    "INFERENCE_METRICS_JSON="
+    + json.dumps(metrics)
+  )
+
   return text_samples
 
 def _ppl_eval(config, logger, tokenizer):

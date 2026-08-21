@@ -1,0 +1,3 @@
+run_id,model,dataset,seq_length,batch_size,num_val_batches,nll,bpd,ppl,wall_time_sec,peak_gpu_mb,notes
+20260821_mdlm_dense,MDLM,openwebtext,1024,4,full,3.13228,4.51893,22.92621,14400,
+,dense baseline

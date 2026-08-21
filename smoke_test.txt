@@ -1,0 +1,14 @@
+Experiment: MDLM likelihood smoke test
+Model: kuleshov-group/mdlm-owt
+Backbone: hf_dit
+Dataset: OpenWebText validation
+Sequence length: 1024
+Validation batches: 5
+Batch size: 4
+Seed: 1
+
+val/nll: 3.26533
+val/bpd: 4.71087
+val/ppl: 26.18872
+
+Status: smoke test only — not used as final baseline.

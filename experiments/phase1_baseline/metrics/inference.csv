@@ -1,0 +1,1 @@
+run_id,model,sampler,steps,seq_length,batch_size,num_sample_batches,seed,gen_ppl,gen_ppl_valid,wall_time_sec,sec_per_sequence,peak_gpu_mb,status,notes
