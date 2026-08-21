@@ -234,14 +234,14 @@ def run_one(args, sampler, steps, repeat):
     }
 
     append_csv(
-        Path(args.output_dir) / "inference.csv",
+        Path(args.output_dir) / "metrics" / "inference.csv",
         row,
     )
 
     print()
     print("Saved:")
     print(
-        Path(args.output_dir) / "inference.csv"
+        Path(args.output_dir) / "metrics" / "inference.csv"
     )
 
 
