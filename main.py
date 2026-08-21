@@ -135,6 +135,36 @@ def generate_samples(config, logger, tokenizer):
       )
 
       hidden_drift_collector.register()
+
+  representation_collector = None
+
+  if os.environ.get(
+      "MDLM_REP_DRIFT",
+      "0"
+  ) == "1":
+
+      from scripts.representation_drift_collector import (
+          RepresentationDriftCollector
+      )
+
+      output_csv = os.environ.get(
+          "MDLM_REP_DRIFT_CSV"
+      )
+
+      if output_csv is None:
+          raise ValueError(
+              "MDLM_REP_DRIFT_CSV must be specified"
+          )
+
+      representation_collector = (
+          RepresentationDriftCollector(
+              diffusion_model=model,
+              num_steps=config.sampling.steps,
+              output_csv=output_csv,
+          )
+      )
+
+      representation_collector.register()
   
   model.gen_ppl_metric.reset()
 
@@ -263,13 +293,20 @@ def generate_samples(config, logger, tokenizer):
     + json.dumps(metrics)
   )
 
-  if hidden_drift_collector is not None:
+  '''if hidden_drift_collector is not None:
 
     hidden_drift_collector.save()
 
     hidden_drift_collector.remove()
+'''
+
+  if representation_collector is not None:
+    representation_collector.save()
+    representation_collector.remove()
 
   return text_samples
+
+ 
 
 def _ppl_eval(config, logger, tokenizer):
   logger.info('Starting Zero Shot Eval.')
