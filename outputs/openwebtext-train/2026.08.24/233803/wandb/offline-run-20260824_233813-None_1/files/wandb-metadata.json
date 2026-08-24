@@ -1,0 +1,142 @@
+{
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.9.25",
+    "heartbeatAt": "2026-08-24T14:38:14.531761",
+    "startedAt": "2026-08-24T14:38:13.934999",
+    "docker": null,
+    "cuda": null,
+    "args": [
+        "mode=ppl_eval",
+        "data=openwebtext-split",
+        "data.cache_dir=/home/khkjoseph/.cache/mdlm/data",
+        "model=small",
+        "parameterization=subs",
+        "backbone=hf_dit",
+        "model.length=1024",
+        "eval.checkpoint_path=/home/khkjoseph/mdlm/checkpoints/mdlm-owt",
+        "eval.generate_samples=false",
+        "eval.compute_generative_perplexity=false",
+        "loader.global_batch_size=1",
+        "loader.eval_global_batch_size=1",
+        "loader.eval_batch_size=1",
+        "trainer.limit_val_batches=1",
+        "seed=1",
+        "+wandb.offline=true"
+    ],
+    "state": "running",
+    "program": "/home/khkjoseph/mdlm/main.py",
+    "codePath": "main.py",
+    "git": {
+        "remote": "https://github.com/khkjoseph/mdlm.git",
+        "commit": "f0be98cd2915a18d673134b1f6893ea501f55f39"
+    },
+    "email": "khkjoseph@github.com",
+    "root": "/home/khkjoseph/mdlm",
+    "host": "LAPTOP-NJ0B7498",
+    "username": "khkjoseph",
+    "executable": "/home/khkjoseph/miniconda3/envs/mdlm/bin/python",
+    "cpu_count": 8,
+    "cpu_count_logical": 16,
+    "cpu_freq": {
+        "current": 3792.627999999999,
+        "min": 0.0,
+        "max": 0.0
+    },
+    "cpu_freq_per_core": [
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 3792.628,
+            "min": 0.0,
+            "max": 0.0
+        }
+    ],
+    "disk": {
+        "total": 1006.853931427002,
+        "used": 220.43121337890625
+    },
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "gpu_count": 1,
+    "gpu_devices": [
+        {
+            "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+            "memory_total": 6442450944
+        }
+    ],
+    "memory": {
+        "total": 7.411769866943359
+    }
+}
