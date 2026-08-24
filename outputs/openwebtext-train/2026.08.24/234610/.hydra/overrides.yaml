@@ -1,0 +1,16 @@
+- mode=ppl_eval
+- data=openwebtext-split
+- data.cache_dir=/home/khkjoseph/.cache/mdlm/data
+- model=small
+- parameterization=subs
+- backbone=hf_dit
+- model.length=1024
+- eval.checkpoint_path=/home/khkjoseph/mdlm/checkpoints/mdlm-owt
+- eval.generate_samples=false
+- eval.compute_generative_perplexity=false
+- loader.global_batch_size=1
+- loader.eval_global_batch_size=1
+- loader.eval_batch_size=1
+- trainer.limit_val_batches=8
+- seed=1
+- +wandb.offline=true

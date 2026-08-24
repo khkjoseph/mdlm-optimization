@@ -1,0 +1,280 @@
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/lightning/fabric/__init__.py:41: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/transformers/utils/hub.py:105: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+[DEV VERSION] Executing: /home/khkjoseph/mdlm/main.py
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+Seed set to 1
+CONFIG
+├── mode
+│   └── ppl_eval                                                                                                                 
+├── diffusion
+│   └── absorbing_state                                                                                                          
+├── backbone
+│   └── hf_dit                                                                                                                   
+├── parameterization
+│   └── subs                                                                                                                     
+├── time_conditioning
+│   └── False                                                                                                                    
+├── T
+│   └── 0                                                                                                                        
+├── subs_masking
+│   └── False                                                                                                                    
+├── seed
+│   └── 1                                                                                                                        
+├── loader
+│   └── global_batch_size: 1                                                                                                     
+│       eval_global_batch_size: 1                                                                                                
+│       batch_size: 1                                                                                                            
+│       eval_batch_size: 1                                                                                                       
+│       num_workers: 16                                                                                                          
+│       pin_memory: true                                                                                                         
+│                                                                                                                                
+├── sampling
+│   └── predictor: ddpm_cache                                                                                                    
+│       steps: 128                                                                                                               
+│       noise_removal: true                                                                                                      
+│       num_sample_batches: 2                                                                                                    
+│       num_sample_log: 2                                                                                                        
+│       semi_ar: false                                                                                                           
+│       stride_length: 1                                                                                                         
+│       num_strides: 1                                                                                                           
+│                                                                                                                                
+├── training
+│   └── ema: 0.9999                                                                                                              
+│       antithetic_sampling: true                                                                                                
+│       importance_sampling: false                                                                                               
+│       sampling_eps: 0.001                                                                                                      
+│       change_of_variables: false                                                                                               
+│                                                                                                                                
+├── eval
+│   └── checkpoint_path: /home/khkjoseph/mdlm/checkpoints/mdlm-owt                                                               
+│       disable_ema: false                                                                                                       
+│       compute_generative_perplexity: false                                                                                     
+│       perplexity_batch_size: 8                                                                                                 
+│       compute_perplexity_on_sanity: false                                                                                      
+│       gen_ppl_eval_model_name_or_path: gpt2-large                                                                              
+│       generate_samples: false                                                                                                  
+│                                                                                                                                
+├── optim
+│   └── weight_decay: 0                                                                                                          
+│       lr: 0.0003                                                                                                               
+│       beta1: 0.9                                                                                                               
+│       beta2: 0.999                                                                                                             
+│       eps: 1.0e-08                                                                                                             
+│                                                                                                                                
+├── trainer
+│   └── _target_: lightning.Trainer                                                                                              
+│       accelerator: cuda                                                                                                        
+│       num_nodes: 1                                                                                                             
+│       devices: 1                                                                                                               
+│       accumulate_grad_batches: 1                                                                                               
+│       gradient_clip_val: 1.0                                                                                                   
+│       precision: bf16                                                                                                          
+│       num_sanity_val_steps: 2                                                                                                  
+│       max_steps: 1000000                                                                                                       
+│       log_every_n_steps: 10                                                                                                    
+│       limit_train_batches: 1.0                                                                                                 
+│       limit_val_batches: 8                                                                                                     
+│       val_check_interval: 10000                                                                                                
+│                                                                                                                                
+├── wandb
+│   └── project: text-diffusion                                                                                                  
+│       notes: Mulan for text                                                                                                    
+│       group: null                                                                                                              
+│       job_type: null                                                                                                           
+│       name: null                                                                                                               
+│       id: None_1                                                                                                               
+│       tags:                                                                                                                    
+│       - loglinear                                                                                                              
+│       - openwebtext-train                                                                                                      
+│       - openwebtext-valid                                                                                                      
+│       offline: true                                                                                                            
+│                                                                                                                                
+├── checkpointing
+│   └── save_dir: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.24/234610                                               
+│       resume_from_ckpt: true                                                                                                   
+│       resume_ckpt_path: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.24/234610/checkpoints/last.ckpt                 
+│                                                                                                                                
+├── callbacks
+│   └── checkpoint_every_n_steps:                                                                                                
+│         _target_: lightning.pytorch.callbacks.ModelCheckpoint                                                                  
+│         save_top_k: -1                                                                                                         
+│         save_last: true                                                                                                        
+│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.24/234610/checkpoints                                  
+│         verbose: true                                                                                                          
+│         auto_insert_metric_name: false                                                                                         
+│         every_n_train_steps: 500                                                                                               
+│       checkpoint_monitor:                                                                                                      
+│         _target_: lightning.pytorch.callbacks.ModelCheckpoint                                                                  
+│         monitor: val/nll                                                                                                       
+│         mode: min                                                                                                              
+│         save_top_k: 1                                                                                                          
+│         save_last: false                                                                                                       
+│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.24/234610/checkpoints                                  
+│         filename: best                                                                                                         
+│         auto_insert_metric_name: false                                                                                         
+│         verbose: true                                                                                                          
+│       learning_rate_monitor:                                                                                                   
+│         _target_: lightning.pytorch.callbacks.LearningRateMonitor                                                              
+│         logging_interval: step                                                                                                 
+│                                                                                                                                
+├── data
+│   └── train: openwebtext-train                                                                                                 
+│       valid: openwebtext-valid                                                                                                 
+│       tokenizer_name_or_path: gpt2                                                                                             
+│       cache_dir: /home/khkjoseph/.cache/mdlm/data                                                                              
+│       wrap: true                                                                                                               
+│       streaming: false                                                                                                         
+│                                                                                                                                
+├── model
+│   └── name: small                                                                                                              
+│       type: ddit                                                                                                               
+│       hidden_size: 768                                                                                                         
+│       cond_dim: 128                                                                                                            
+│       length: 1024                                                                                                             
+│       n_blocks: 12                                                                                                             
+│       n_heads: 12                                                                                                              
+│       scale_by_sigma: true                                                                                                     
+│       dropout: 0.1                                                                                                             
+│       tie_word_embeddings: false                                                                                               
+│                                                                                                                                
+├── strategy
+│   └── _target_: lightning.pytorch.strategies.DDPStrategy                                                                       
+│       find_unused_parameters: false                                                                                            
+│                                                                                                                                
+├── noise
+│   └── type: loglinear                                                                                                          
+│       sigma_min: 0.0001                                                                                                        
+│       sigma_max: 20                                                                                                            
+│                                                                                                                                
+└── lr_scheduler
+    └── _target_: transformers.get_constant_schedule_with_warmup                                                                 
+        num_warmup_steps: 2500                                                                                                   
+                                                                                                                                 
+[2026-08-24 23:46:11,082][__main__][INFO] - Starting Zero Shot Eval.
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/lightning/fabric/connector.py:563: `precision=bf16` is supported for historical reasons but its usage is discouraged. Please set your precision to bf16-mixed instead!
+Using bfloat16 Automatic Mixed Precision (AMP)
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+IPU available: False, using: 0 IPUs
+HPU available: False, using: 0 HPUs
+`Trainer(limit_train_batches=1.0)` was configured so 100% of the batches per epoch will be used..
+[2026-08-24 23:46:13,148][dataloader][INFO] - Loading data from: /home/khkjoseph/.cache/mdlm/data/openwebtext-valid_validation_bs1024_wrapped.dat
+You are using a CUDA device ('NVIDIA GeForce RTX 3050 6GB Laptop GPU') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+[rank: 0] Seed set to 1
+Initializing distributed: GLOBAL_RANK: 0, MEMBER: 1/1
+----------------------------------------------------------------------------------------------------
+distributed_backend=nccl
+All distributed processes registered. Starting with 1 processes
+----------------------------------------------------------------------------------------------------
+
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/wandb/apis/public.py:3046: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+wandb: WARNING `resume` will be ignored since W&B syncing is set to `offline`. Starting a new run with run id None_1.
+wandb: Tracking run with wandb version 0.13.5
+wandb: W&B syncing is set to `offline` in this directory.  
+wandb: Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:492: Your `val_dataloader`'s sampler has shuffling enabled, it is strongly recommended that you turn shuffling off for val/test dataloaders.
+Validation: |          | 0/? [00:00<?, ?it/s]Validation:   0%|          | 0/8 [00:00<?, ?it/s]Validation DataLoader 0:   0%|          | 0/8 [00:00<?, ?it/s][Phase2B] batch=0: wrote 48 rows -> /home/khkjoseph/mdlm/experiments/phase2_drift/metrics/phase2b_sensitivity.csv
+Validation DataLoader 0:  12%|█▎        | 1/8 [00:09<01:03,  0.11it/s][Phase2B] batch=1: wrote 48 rows -> /home/khkjoseph/mdlm/experiments/phase2_drift/metrics/phase2b_sensitivity.csv
+Validation DataLoader 0:  25%|██▌       | 2/8 [00:15<00:47,  0.13it/s][Phase2B] batch=2: wrote 48 rows -> /home/khkjoseph/mdlm/experiments/phase2_drift/metrics/phase2b_sensitivity.csv
+Validation DataLoader 0:  38%|███▊      | 3/8 [00:21<00:35,  0.14it/s][Phase2B] batch=3: wrote 48 rows -> /home/khkjoseph/mdlm/experiments/phase2_drift/metrics/phase2b_sensitivity.csv
+Validation DataLoader 0:  50%|█████     | 4/8 [00:27<00:27,  0.15it/s][Phase2B] batch=4: wrote 48 rows -> /home/khkjoseph/mdlm/experiments/phase2_drift/metrics/phase2b_sensitivity.csv
+Validation DataLoader 0:  62%|██████▎   | 5/8 [00:32<00:19,  0.15it/s][Phase2B] batch=5: wrote 48 rows -> /home/khkjoseph/mdlm/experiments/phase2_drift/metrics/phase2b_sensitivity.csv
+Validation DataLoader 0:  75%|███████▌  | 6/8 [00:37<00:12,  0.16it/s][Phase2B] batch=6: wrote 48 rows -> /home/khkjoseph/mdlm/experiments/phase2_drift/metrics/phase2b_sensitivity.csv
+Validation DataLoader 0:  88%|████████▊ | 7/8 [00:43<00:06,  0.16it/s][Phase2B] batch=7: wrote 48 rows -> /home/khkjoseph/mdlm/experiments/phase2_drift/metrics/phase2b_sensitivity.csv
+Validation DataLoader 0: 100%|██████████| 8/8 [00:49<00:00,  0.16it/s]Validation DataLoader 0: 100%|██████████| 8/8 [00:49<00:00,  0.16it/s]
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃      Validate metric      ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│          val/bpd          │     4.778974854649824     │
+│          val/nll          │    3.3125329464673996     │
+│          val/ppl          │    27.454578451933642     │
+└───────────────────────────┴───────────────────────────┘
+wandb: Waiting for W&B process to finish... (success).
+wandb: 
+wandb: Run history:
+wandb:               epoch ▁
+wandb: trainer/global_step ▁
+wandb:             val/bpd ▁
+wandb:             val/nll ▁
+wandb:             val/ppl ▁
+wandb: 
+wandb: Run summary:
+wandb:               epoch 0
+wandb: trainer/global_step 0
+wandb:             val/bpd 4.77897
+wandb:             val/nll 3.31253
+wandb:             val/ppl 27.45458
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync ./wandb/offline-run-20260824_234615-None_1
+wandb: Find logs at: ./wandb/offline-run-20260824_234615-None_1/logs

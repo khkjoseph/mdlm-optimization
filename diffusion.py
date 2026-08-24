@@ -410,7 +410,93 @@ class Diffusion(L.LightningModule):
     assert self.valid_metrics.nll.weight == 0
 
   def validation_step(self, batch, batch_idx):
-    return self._compute_loss(batch, prefix='val')
+
+    # =====================================================
+    # Phase 2B:
+    # Representation drift vs functional sensitivity
+    # =====================================================
+
+    if (
+        os.environ.get(
+            "MDLM_PHASE2B",
+            "0"
+        ) == "1"
+        and not self.trainer.sanity_checking
+    ):
+
+        max_batches = int(
+            os.environ.get(
+                "MDLM_PHASE2B_MAX_BATCHES",
+                "4"
+            )
+        )
+
+        if batch_idx < max_batches:
+
+            if not hasattr(
+                self,
+                "_phase2b_analyzer"
+            ):
+
+                from scripts.phase2b_sensitivity import (
+                    Phase2BSensitivity
+                )
+
+                stages = tuple(
+                    float(x)
+                    for x in os.environ.get(
+                        "MDLM_PHASE2B_STAGES",
+                        "0.8,0.6,0.4,0.2"
+                    ).split(",")
+                )
+
+                self._phase2b_analyzer = (
+                    Phase2BSensitivity(
+                        model=self,
+
+                        csv_path=os.environ.get(
+                            "MDLM_PHASE2B_CSV",
+                            "experiments/"
+                            "phase2_drift/"
+                            "metrics/"
+                            "phase2b_sensitivity.csv"
+                        ),
+
+                        stages=stages,
+
+                        dt=float(
+                            os.environ.get(
+                                "MDLM_PHASE2B_DT",
+                                "0.01"
+                            )
+                        ),
+
+                        intervention_size=int(
+                            os.environ.get(
+                                "MDLM_PHASE2B_K",
+                                "32"
+                            )
+                        ),
+
+                        seed=int(
+                            os.environ.get(
+                                "MDLM_PHASE2B_SEED",
+                                "123"
+                            )
+                        ),
+                    )
+                )
+
+            self._phase2b_analyzer.analyze_batch(
+                batch,
+                batch_idx,
+            )
+
+    # Normal MDLM validation is unchanged.
+    return self._compute_loss(
+        batch,
+        prefix='val'
+    )
 
   def on_validation_epoch_end(self):
     if ((self.config.eval.compute_perplexity_on_sanity

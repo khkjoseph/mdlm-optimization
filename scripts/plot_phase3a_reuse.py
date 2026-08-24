@@ -6,17 +6,17 @@ import matplotlib.pyplot as plt
 
 
 INPUT = Path(
-    "experiments/phase3_reuse/"
+    "experiments/phase3a_reuse/"
     "metrics/reuse_runs.csv"
 )
 
 SUMMARY = Path(
-    "experiments/phase3_reuse/"
+    "experiments/phase3a_reuse/"
     "metrics/reuse_summary.csv"
 )
 
 OUTPUT_DIR = Path(
-    "experiments/phase3_reuse/plots"
+    "experiments/phase3a_reuse/plots"
 )
 
 OUTPUT_DIR.mkdir(

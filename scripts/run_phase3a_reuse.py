@@ -15,7 +15,7 @@ ROOT = Path.cwd()
 OUTPUT_DIR = (
     ROOT
     / "experiments"
-    / "phase3_reuse"
+    / "phase3a_reuse"
 )
 
 METRICS_DIR = (
@@ -229,7 +229,7 @@ def parse_output(text):
     reuse = {}
 
     match = re.search(
-        r"PHASE3_REUSE_JSON=(\{.*\})",
+        r"PHASE3A_REUSE_JSON=(\{.*\})",
         text,
     )
 
@@ -315,18 +315,18 @@ def run_one(
     if method != "dense":
 
         env[
-            "MDLM_STALE_REUSE"
+            "MDLM_PHASE3A_STALE_REUSE"
         ] = "1"
 
         env[
-            "MDLM_STALE_REUSE_LAYERS"
+            "MDLM_PHASE3A_STALE_REUSE_LAYERS"
         ] = ",".join(
             str(x)
             for x in layers
         )
 
         env[
-            "MDLM_STALE_REUSE_INTERVAL"
+            "MDLM_PHASE3A_STALE_REUSE_INTERVAL"
         ] = str(interval)
 
     print()

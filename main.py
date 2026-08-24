@@ -168,46 +168,220 @@ def generate_samples(config, logger, tokenizer):
   
   model.gen_ppl_metric.reset()
   # =========================================================
-  # Phase 3: stale hidden-state reuse experiment
+  # Phase 3 interventions
   # =========================================================
 
-  stale_reuse = None
+  phase3a_reuse = None
+  phase3b_reuse = None
 
-  if os.environ.get(
-      "MDLM_STALE_REUSE",
-      "0"
-  ) == "1":
+  phase3a_enabled = (
+      os.environ.get(
+          "MDLM_PHASE3A_STALE_REUSE",
+          "0"
+      )
+      == "1"
+  )
 
-      from scripts.stale_hidden_reuse import (
+  phase3b_enabled = (
+      os.environ.get(
+          "MDLM_PHASE3B_KV_REUSE",
+          "0"
+      )
+      == "1"
+  )
+
+  if phase3a_enabled and phase3b_enabled:
+      raise RuntimeError(
+          "Do not enable Phase 3A and "
+          "Phase 3B in the same run."
+      )
+
+
+  # =========================================================
+  # Phase 3A:
+  # trajectory-level stale hidden-state reuse
+  # =========================================================
+
+  if phase3a_enabled:
+
+      from scripts.phase3a_stale_hidden_reuse import (
           StaleHiddenReuse
       )
 
       layer_string = os.environ.get(
-          "MDLM_STALE_REUSE_LAYERS",
+          "MDLM_PHASE3A_STALE_REUSE_LAYERS",
           ""
       )
 
       layers = [
           int(x)
           for x in layer_string.split(",")
-          if x.strip() != ""
+          if x.strip()
       ]
 
       refresh_interval = int(
           os.environ.get(
-              "MDLM_STALE_REUSE_INTERVAL",
+              "MDLM_PHASE3A_STALE_REUSE_INTERVAL",
               "2"
           )
       )
 
-      stale_reuse = StaleHiddenReuse(
+      phase3a_reuse = StaleHiddenReuse(
           diffusion_model=model,
           num_steps=config.sampling.steps,
           layers=layers,
           refresh_interval=refresh_interval,
       )
 
-      stale_reuse.register()
+      phase3a_reuse.register()
+
+
+  # =========================================================
+  # Phase 3B:
+  # trajectory-level stale K/V inside bidirectional attention
+  # =========================================================
+
+  if phase3b_enabled:
+
+      from scripts.phase3b_kv_reuse import (
+          StaleKVReuse
+      )
+
+      layer_string = os.environ.get(
+          "MDLM_PHASE3B_KV_REUSE_LAYERS",
+          ",".join(
+              str(i)
+              for i in range(12)
+          )
+      )
+
+      layers = [
+          int(x)
+          for x in layer_string.split(",")
+          if x.strip()
+      ]
+
+      phase3b_reuse = StaleKVReuse(
+          diffusion_model=model,
+
+          num_steps=config.sampling.steps,
+
+          layers=layers,
+
+          start_frac=float(
+              os.environ.get(
+                  "MDLM_PHASE3B_KV_START_FRAC",
+                  "0.0"
+              )
+          ),
+
+          end_frac=float(
+              os.environ.get(
+                  "MDLM_PHASE3B_KV_END_FRAC",
+                  "1.0"
+              )
+          ),
+
+          refresh_interval=int(
+              os.environ.get(
+                  "MDLM_PHASE3B_KV_INTERVAL",
+                  "2"
+              )
+          ),
+
+          max_tokens_per_layer=int(
+              os.environ.get(
+                  "MDLM_PHASE3B_KV_MAX_TOKENS",
+                  "32"
+              )
+          ),
+
+          seed=int(
+              os.environ.get(
+                  "MDLM_PHASE3B_KV_SEED",
+                  "123"
+              )
+          ),
+
+          require_full_budget=(
+              os.environ.get(
+                  "MDLM_PHASE3B_KV_REQUIRE_FULL_BUDGET",
+                  "1"
+              )
+              == "1"
+          ),
+      )
+
+      phase3b_reuse.register()
+
+  phase4 = None
+
+  if os.environ.get(
+      "MDLM_PHASE4",
+      "0"
+  ) == "1":
+
+      from scripts.phase4_selective_refresh import (
+          SelectiveBidirectionalRefresh
+      )
+
+      phase4 = SelectiveBidirectionalRefresh(
+          diffusion_model=model,
+
+          num_steps=config.sampling.steps,
+
+          policy=os.environ.get(
+              "MDLM_PHASE4_POLICY",
+              "selective"
+          ),
+
+          selective_start_frac=float(
+              os.environ.get(
+                  "MDLM_PHASE4_START_FRAC",
+                  "0.75"
+              )
+          ),
+
+          refresh_interval=int(
+              os.environ.get(
+                  "MDLM_PHASE4_REFRESH_INTERVAL",
+                  "2"
+              )
+          ),
+
+          grace_steps=int(
+              os.environ.get(
+                  "MDLM_PHASE4_GRACE_STEPS",
+                  "1"
+              )
+          ),
+
+          sparse_output_head=(
+              os.environ.get(
+                  "MDLM_PHASE4_SPARSE_HEAD",
+                  "1"
+              )
+              == "1"
+          ),
+
+          trace_csv=os.environ.get(
+              "MDLM_PHASE4_TRACE_CSV",
+              None
+          ),
+      )
+
+      phase4.install()
+
+  if (
+    phase4 is not None
+    and (
+        phase3a_reuse is not None
+        or phase3b_reuse is not None
+    )
+):
+    raise RuntimeError(
+        "Run Phase 3 and Phase 4 separately."
+    )
 
   if config.eval.disable_ema:
     logger.info('Disabling EMA.')
@@ -341,20 +515,43 @@ def generate_samples(config, logger, tokenizer):
     hidden_drift_collector.remove()
 '''
 
-  if representation_collector is not None:
-    representation_collector.save()
-    representation_collector.remove()
-  
-  if stale_reuse is not None:
+  # =========================================================
+  # Phase 3 summaries
+  # =========================================================
 
-      reuse_summary = stale_reuse.summary()
+  if phase3a_reuse is not None:
 
       print(
-          "PHASE3_REUSE_JSON="
-          + json.dumps(reuse_summary)
+          "PHASE3A_REUSE_JSON="
+          + json.dumps(
+              phase3a_reuse.summary()
+          )
       )
 
-      stale_reuse.remove()
+      phase3a_reuse.remove()
+
+
+  if phase3b_reuse is not None:
+
+      print(
+          "PHASE3B_KV_REUSE_JSON="
+          + json.dumps(
+              phase3b_reuse.summary()
+          )
+      )
+
+      phase3b_reuse.remove()
+
+  if phase4 is not None:
+
+    print(
+        "PHASE4_METRICS_JSON="
+        + json.dumps(
+            phase4.summary()
+        )
+    )
+
+    phase4.remove()
 
   return text_samples
 

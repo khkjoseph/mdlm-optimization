@@ -1,0 +1,2 @@
+[2026-08-24 23:42:17,825][__main__][INFO] - Starting Zero Shot Eval.
+[2026-08-24 23:42:20,754][dataloader][INFO] - Loading data from: /home/khkjoseph/.cache/mdlm/data/openwebtext-valid_validation_bs1024_wrapped.dat

@@ -26,20 +26,20 @@ python scripts/plot_phase2_summary.py
 
 echo
 echo "===================================================="
-echo "3/5 PHASE 3 — 100 STEPS, THREE SEEDS"
+echo "3/5 PHASE 3A — 100 STEPS, THREE SEEDS"
 echo "===================================================="
 
-python scripts/run_phase3_reuse.py \
+python scripts/run_phase3a_reuse.py \
     --steps 100 \
     --seeds 1 2 3
 
 
 echo
 echo "===================================================="
-echo "4/5 PHASE 3 — 200 STEPS, ONE SEED"
+echo "4/5 PHASE 3A — 200 STEPS, ONE SEED"
 echo "===================================================="
 
-python scripts/run_phase3_reuse.py \
+python scripts/run_phase3a_reuse.py \
     --steps 200 \
     --seeds 1
 
@@ -49,7 +49,7 @@ echo "===================================================="
 echo "5/5 PHASE 3 VISUALIZATION"
 echo "===================================================="
 
-python scripts/plot_phase3_reuse.py
+python scripts/plot_phase3a_reuse.py
 
 
 echo
