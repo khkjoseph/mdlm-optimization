@@ -1,0 +1,273 @@
+nohup: ignoring input
+====================================================
+1/5 PHASE 2 REPRESENTATION SWEEP
+====================================================
+
+====================================================
+Phase 2: steps=100 seed=1
+====================================================
+SUCCESS
+/home/khkjoseph/mdlm/experiments/phase2_drift/metrics/ddpm_s100_seed1_rep.csv
+
+====================================================
+Phase 2: steps=200 seed=1
+====================================================
+SUCCESS
+/home/khkjoseph/mdlm/experiments/phase2_drift/metrics/ddpm_s200_seed1_rep.csv
+
+====================================================
+Phase 2: steps=100 seed=2
+====================================================
+SUCCESS
+/home/khkjoseph/mdlm/experiments/phase2_drift/metrics/ddpm_s100_seed2_rep.csv
+
+====================================================
+Phase 2: steps=200 seed=2
+====================================================
+SUCCESS
+/home/khkjoseph/mdlm/experiments/phase2_drift/metrics/ddpm_s200_seed2_rep.csv
+
+====================================================
+Phase 2: steps=100 seed=3
+====================================================
+SUCCESS
+/home/khkjoseph/mdlm/experiments/phase2_drift/metrics/ddpm_s100_seed3_rep.csv
+
+====================================================
+Phase 2: steps=200 seed=3
+====================================================
+SUCCESS
+/home/khkjoseph/mdlm/experiments/phase2_drift/metrics/ddpm_s200_seed3_rep.csv
+
+====================================================
+Phase 2: steps=500 seed=1
+====================================================
+Already exists -> skipping:
+/home/khkjoseph/mdlm/experiments/phase2_drift/metrics/ddpm_s500_seed1_rep.csv
+
+====================================================
+Phase 2: steps=1000 seed=1
+====================================================
+SUCCESS
+/home/khkjoseph/mdlm/experiments/phase2_drift/metrics/ddpm_s1000_seed1_rep.csv
+
+====================================================
+Phase 2 sweep finished
+====================================================
+
+====================================================
+2/5 PHASE 2 VISUALIZATION
+====================================================
+Processing steps=1000, seed=1
+Processing steps=100, seed=1
+Processing steps=100, seed=2
+Processing steps=100, seed=3
+Processing steps=200, seed=1
+Processing steps=200, seed=2
+Processing steps=200, seed=3
+Processing steps=25, seed=1
+Processing steps=500, seed=1
+
+Phase 2 visualization complete.
+Summary: experiments/phase2_drift/metrics/phase2_layer_summary.csv
+Plots: experiments/phase2_drift/plots
+
+====================================================
+3/5 PHASE 3 — 100 STEPS, THREE SEEDS
+====================================================
+Lowest-drift 3 layers: [1, 2, 0]
+Lowest-drift 6 layers: [1, 2, 0, 3, 4, 5]
+
+============================================
+dense: steps=100, seed=1
+completed: Gen-PPL=71.35094451904297, reuse=0.0
+
+============================================
+dense: steps=100, seed=2
+completed: Gen-PPL=85.25398254394531, reuse=0.0
+
+============================================
+dense: steps=100, seed=3
+completed: Gen-PPL=119.49763488769531, reuse=0.0
+
+============================================
+prefix3_r2: steps=100, seed=1
+layers=[0, 1, 2], refresh=2
+completed: Gen-PPL=80.90343475341797, reuse=0.23591796875
+
+============================================
+prefix3_r2: steps=100, seed=2
+layers=[0, 1, 2], refresh=2
+completed: Gen-PPL=91.79536437988281, reuse=0.243388671875
+
+============================================
+prefix3_r2: steps=100, seed=3
+layers=[0, 1, 2], refresh=2
+completed: Gen-PPL=106.6655502319336, reuse=0.24263671875
+
+============================================
+prefix6_r2: steps=100, seed=1
+layers=[0, 1, 2, 3, 4, 5], refresh=2
+completed: Gen-PPL=69.05879211425781, reuse=0.23662109375
+
+============================================
+prefix6_r2: steps=100, seed=2
+layers=[0, 1, 2, 3, 4, 5], refresh=2
+completed: Gen-PPL=110.70470428466797, reuse=0.242900390625
+
+============================================
+prefix6_r2: steps=100, seed=3
+layers=[0, 1, 2, 3, 4, 5], refresh=2
+completed: Gen-PPL=98.83214569091797, reuse=0.23767578125
+
+============================================
+prefix9_r2: steps=100, seed=1
+layers=[0, 1, 2, 3, 4, 5, 6, 7, 8], refresh=2
+completed: Gen-PPL=57.93926239013672, reuse=0.240546875
+
+============================================
+prefix9_r2: steps=100, seed=2
+layers=[0, 1, 2, 3, 4, 5, 6, 7, 8], refresh=2
+completed: Gen-PPL=98.74763488769531, reuse=0.24302734375
+
+============================================
+prefix9_r2: steps=100, seed=3
+layers=[0, 1, 2, 3, 4, 5, 6, 7, 8], refresh=2
+completed: Gen-PPL=82.62850952148438, reuse=0.239609375
+
+============================================
+lowH3_r2: steps=100, seed=1
+layers=[1, 2, 0], refresh=2
+completed: Gen-PPL=80.90343475341797, reuse=0.23591796875
+
+============================================
+lowH3_r2: steps=100, seed=2
+layers=[1, 2, 0], refresh=2
+completed: Gen-PPL=91.79536437988281, reuse=0.243388671875
+
+============================================
+lowH3_r2: steps=100, seed=3
+layers=[1, 2, 0], refresh=2
+completed: Gen-PPL=106.6655502319336, reuse=0.24263671875
+
+============================================
+lowH6_r2: steps=100, seed=1
+layers=[1, 2, 0, 3, 4, 5], refresh=2
+completed: Gen-PPL=69.05879211425781, reuse=0.23662109375
+
+============================================
+lowH6_r2: steps=100, seed=2
+layers=[1, 2, 0, 3, 4, 5], refresh=2
+completed: Gen-PPL=110.70470428466797, reuse=0.242900390625
+
+============================================
+lowH6_r2: steps=100, seed=3
+layers=[1, 2, 0, 3, 4, 5], refresh=2
+completed: Gen-PPL=98.83214569091797, reuse=0.23767578125
+
+============================================
+lowH6_r4: steps=100, seed=1
+layers=[1, 2, 0, 3, 4, 5], refresh=4
+completed: Gen-PPL=79.07351684570312, reuse=0.35138671875
+
+============================================
+lowH6_r4: steps=100, seed=2
+layers=[1, 2, 0, 3, 4, 5], refresh=4
+completed: Gen-PPL=109.18307495117188, reuse=0.3645703125
+
+============================================
+lowH6_r4: steps=100, seed=3
+layers=[1, 2, 0, 3, 4, 5], refresh=4
+completed: Gen-PPL=102.27082824707031, reuse=0.36052734375
+
+============================================
+lowH6_r8: steps=100, seed=1
+layers=[1, 2, 0, 3, 4, 5], refresh=8
+completed: Gen-PPL=81.22750854492188, reuse=0.38880859375
+
+============================================
+lowH6_r8: steps=100, seed=2
+layers=[1, 2, 0, 3, 4, 5], refresh=8
+completed: Gen-PPL=83.63261413574219, reuse=0.393818359375
+
+============================================
+lowH6_r8: steps=100, seed=3
+layers=[1, 2, 0, 3, 4, 5], refresh=8
+completed: Gen-PPL=137.8844451904297, reuse=0.38845703125
+
+====================================================
+4/5 PHASE 3 — 200 STEPS, ONE SEED
+====================================================
+Lowest-drift 3 layers: [1, 2, 0]
+Lowest-drift 6 layers: [1, 2, 0, 3, 4, 5]
+
+============================================
+dense: steps=200, seed=1
+completed: Gen-PPL=65.6951904296875, reuse=0.0
+
+============================================
+prefix3_r2: steps=200, seed=1
+layers=[0, 1, 2], refresh=2
+completed: Gen-PPL=59.773780822753906, reuse=0.239951171875
+
+============================================
+prefix6_r2: steps=200, seed=1
+layers=[0, 1, 2, 3, 4, 5], refresh=2
+completed: Gen-PPL=67.1029052734375, reuse=0.2432177734375
+
+============================================
+prefix9_r2: steps=200, seed=1
+layers=[0, 1, 2, 3, 4, 5, 6, 7, 8], refresh=2
+completed: Gen-PPL=65.2720947265625, reuse=0.244423828125
+
+============================================
+lowH3_r2: steps=200, seed=1
+layers=[1, 2, 0], refresh=2
+completed: Gen-PPL=59.773780822753906, reuse=0.239951171875
+
+============================================
+lowH6_r2: steps=200, seed=1
+layers=[1, 2, 0, 3, 4, 5], refresh=2
+completed: Gen-PPL=67.1029052734375, reuse=0.2432177734375
+
+============================================
+lowH6_r4: steps=200, seed=1
+layers=[1, 2, 0, 3, 4, 5], refresh=4
+completed: Gen-PPL=55.36570358276367, reuse=0.3567041015625
+
+============================================
+lowH6_r8: steps=200, seed=1
+layers=[1, 2, 0, 3, 4, 5], refresh=8
+completed: Gen-PPL=70.9298324584961, reuse=0.4024658203125
+
+====================================================
+5/5 PHASE 3 VISUALIZATION
+====================================================
+
+===== PHASE 3 SUMMARY =====
+
+ steps     method  n_layers  refresh_interval  n_runs  mean_gen_ppl  std_gen_ppl  mean_delta_gen_ppl  std_delta_gen_ppl  mean_reuse_fraction
+   100      dense         0                 1       3     92.034187    24.779111            0.000000           0.000000             0.000000
+   100   lowH3_r2         3                 2       3     93.121450    12.932151            1.087262          12.148163             0.240648
+   100   lowH6_r2         6                 2       3     92.865214    21.454573            0.831027          23.216199             0.239066
+   100   lowH6_r4         6                 4       3     96.842473    15.771704            4.808286          20.732144             0.358828
+   100   lowH6_r8         6                 8       3    100.914856    32.039180            8.880669          10.041198             0.390361
+   100 prefix3_r2         3                 2       3     93.121450    12.932151            1.087262          12.148163             0.240648
+   100 prefix6_r2         6                 2       3     92.865214    21.454573            0.831027          23.216199             0.239066
+   100 prefix9_r2         9                 2       3     79.771802    20.553623          -12.262385          25.201052             0.241061
+   200      dense         0                 1       1     65.695190          NaN            0.000000                NaN             0.000000
+   200   lowH3_r2         3                 2       1     59.773781          NaN           -5.921410                NaN             0.239951
+   200   lowH6_r2         6                 2       1     67.102905          NaN            1.407715                NaN             0.243218
+   200   lowH6_r4         6                 4       1     55.365704          NaN          -10.329487                NaN             0.356704
+   200   lowH6_r8         6                 8       1     70.929832          NaN            5.234642                NaN             0.402466
+   200 prefix3_r2         3                 2       1     59.773781          NaN           -5.921410                NaN             0.239951
+   200 prefix6_r2         6                 2       1     67.102905          NaN            1.407715                NaN             0.243218
+   200 prefix9_r2         9                 2       1     65.272095          NaN           -0.423096                NaN             0.244424
+
+Saved summary: experiments/phase3_reuse/metrics/reuse_summary.csv
+Saved plots: experiments/phase3_reuse/plots
+
+====================================================
+ALL EXPERIMENTS FINISHED
+====================================================
+Sun Aug 23 18:17:56 KST 2026

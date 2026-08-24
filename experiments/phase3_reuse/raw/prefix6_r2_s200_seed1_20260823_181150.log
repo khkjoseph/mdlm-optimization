@@ -1,0 +1,226 @@
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/lightning/fabric/__init__.py:41: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/transformers/utils/hub.py:105: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+[DEV VERSION] Executing: /home/khkjoseph/mdlm/main.py
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+Seed set to 1
+CONFIG
+├── mode
+│   └── sample_eval                                                             
+├── diffusion
+│   └── absorbing_state                                                         
+├── backbone
+│   └── hf_dit                                                                  
+├── parameterization
+│   └── subs                                                                    
+├── time_conditioning
+│   └── False                                                                   
+├── T
+│   └── 0                                                                       
+├── subs_masking
+│   └── False                                                                   
+├── seed
+│   └── 1                                                                       
+├── loader
+│   └── global_batch_size: 1                                                    
+│       eval_global_batch_size: 1                                               
+│       batch_size: 1                                                           
+│       eval_batch_size: 1                                                      
+│       num_workers: 16                                                         
+│       pin_memory: true                                                        
+│                                                                               
+├── sampling
+│   └── predictor: ddpm                                                         
+│       steps: 200                                                              
+│       noise_removal: true                                                     
+│       num_sample_batches: 1                                                   
+│       num_sample_log: 2                                                       
+│       semi_ar: false                                                          
+│       stride_length: 1                                                        
+│       num_strides: 1                                                          
+│                                                                               
+├── training
+│   └── ema: 0.9999                                                             
+│       antithetic_sampling: true                                               
+│       importance_sampling: false                                              
+│       sampling_eps: 0.001                                                     
+│       change_of_variables: false                                              
+│                                                                               
+├── eval
+│   └── checkpoint_path: /home/khkjoseph/mdlm/checkpoints/mdlm-owt              
+│       disable_ema: false                                                      
+│       compute_generative_perplexity: false                                    
+│       perplexity_batch_size: 8                                                
+│       compute_perplexity_on_sanity: false                                     
+│       gen_ppl_eval_model_name_or_path: gpt2-large                             
+│       generate_samples: true                                                  
+│                                                                               
+├── optim
+│   └── weight_decay: 0                                                         
+│       lr: 0.0003                                                              
+│       beta1: 0.9                                                              
+│       beta2: 0.999                                                            
+│       eps: 1.0e-08                                                            
+│                                                                               
+├── trainer
+│   └── _target_: lightning.Trainer                                             
+│       accelerator: cuda                                                       
+│       num_nodes: 1                                                            
+│       devices: 1                                                              
+│       accumulate_grad_batches: 1                                              
+│       gradient_clip_val: 1.0                                                  
+│       precision: bf16                                                         
+│       num_sanity_val_steps: 2                                                 
+│       max_steps: 1000000                                                      
+│       log_every_n_steps: 10                                                   
+│       limit_train_batches: 1.0                                                
+│       limit_val_batches: 1.0                                                  
+│       val_check_interval: 10000                                               
+│                                                                               
+├── wandb
+│   └── project: text-diffusion                                                 
+│       notes: Mulan for text                                                   
+│       group: null                                                             
+│       job_type: null                                                          
+│       name: null                                                              
+│       id: None_1                                                              
+│       tags:                                                                   
+│       - loglinear                                                             
+│       - openwebtext-train                                                     
+│       - openwebtext-valid                                                     
+│       offline: true                                                           
+│                                                                               
+├── checkpointing
+│   └── save_dir: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.23/1811
+│       resume_from_ckpt: true                                                  
+│       resume_ckpt_path: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08
+│                                                                               
+├── callbacks
+│   └── checkpoint_every_n_steps:                                               
+│         _target_: lightning.pytorch.callbacks.ModelCheckpoint                 
+│         save_top_k: -1                                                        
+│         save_last: true                                                       
+│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.23/181
+│         verbose: true                                                         
+│         auto_insert_metric_name: false                                        
+│         every_n_train_steps: 500                                              
+│       checkpoint_monitor:                                                     
+│         _target_: lightning.pytorch.callbacks.ModelCheckpoint                 
+│         monitor: val/nll                                                      
+│         mode: min                                                             
+│         save_top_k: 1                                                         
+│         save_last: false                                                      
+│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.23/181
+│         filename: best                                                        
+│         auto_insert_metric_name: false                                        
+│         verbose: true                                                         
+│       learning_rate_monitor:                                                  
+│         _target_: lightning.pytorch.callbacks.LearningRateMonitor             
+│         logging_interval: step                                                
+│                                                                               
+├── data
+│   └── train: openwebtext-train                                                
+│       valid: openwebtext-valid                                                
+│       tokenizer_name_or_path: gpt2                                            
+│       cache_dir: /home/khkjoseph/.cache/mdlm/data                             
+│       wrap: true                                                              
+│       streaming: false                                                        
+│                                                                               
+├── model
+│   └── name: small                                                             
+│       type: ddit                                                              
+│       hidden_size: 768                                                        
+│       cond_dim: 128                                                           
+│       length: 1024                                                            
+│       n_blocks: 12                                                            
+│       n_heads: 12                                                             
+│       scale_by_sigma: true                                                    
+│       dropout: 0.1                                                            
+│       tie_word_embeddings: false                                              
+│                                                                               
+├── strategy
+│   └── _target_: lightning.pytorch.strategies.DDPStrategy                      
+│       find_unused_parameters: false                                           
+│                                                                               
+├── noise
+│   └── type: loglinear                                                         
+│       sigma_min: 0.0001                                                       
+│       sigma_max: 20                                                           
+│                                                                               
+└── lr_scheduler
+    └── _target_: transformers.get_constant_schedule_with_warmup                
+        num_warmup_steps: 2500                                                  
+                                                                                
+[2026-08-23 18:11:55,644][__main__][INFO] - Generating samples.
+[StaleHiddenReuse] layers=[0, 1, 2, 3, 4, 5], refresh_interval=2
+Text samples: ['<|endoftext|>�We have devised a vision three way plan that I’ve thought has a great effect on moving forward when plans development of subways,” said Charles Jeffed.\n\nThe reason why a regulation set by many cities may sometimes look like a temporary fare reduction one is the MTA decided to defer to the Federal Office of Urban Affairs over a high equity rule. There’s a large cash flow shortfall on trains use by about 50 percent of commuter trains that is limited by federal rules, law but handy to cities as paying for over 75 percent of their revenue is used on infrastructure not for ridership like the San Frans Ferry.\n\nGeneral Manager Margaret Drestell said she could use new federal rules to break document right on these payment rules, as is individual law, in very sophisticated cases, so the MTA had to look at the new proposals.\n\nNor city will launch such severe mass transit legislation. The 1950s already were completely separate from automobile and buses.\n\nNew York City transit system is separated by shared bus shared lanes.\n\nSegregation transit just ignores cuts.\n\nNew Jersey now violates state law by proposing removing any regional restrictions (that states that the MTA may assume the general direction of the island’s roads).\n\nThe group reiterated that next spring the MTA “is looking forward to identifying subways and what we do to improve our traffic flow on a timely basis.”\n\nThis next year, which it proposes to permit drivers to wait on trains than stop at First Street, would be dispersed in perment in the same way that drivers blame MTA in London, to slow traffic. The group notes that their board would still have to fully respond for a spillover between area and common use.\n\n“Their proposal is quite impure. Unfortunately it’s not enough that we can stop a made-up design. We have to expand up with a pilot,” said Pyneman.\n\nRead his reaction to this here.\n\nThe proposal was debated in late May this year and is highlighted in blue.\n\nUrban groups launched a letter this week urging the public to reject the new proposal for perpetual fare hikes:\n\n“We have nothing to like about the proposed regulation,” said 652 President Charlie Harrison Hanson. “We discussed coverage and transportation reform well two years ago, and we need to make sure our transportation activities return to what they were. Time should be spent servicing riders as a guide for helping them feel less dependent on service. This is one way we expect that the MTA will begin to consider paying additional revenue that would bring choice and flexibility, provides for the best use of existing roads, and is an important resource to transit riders that want cheaper cars and more frequent routes — sometimes less congestion.” Sign up to Monitor’s email updates throughout the debate.\n\nBut wait, have we fairness? Maybe a new mandate means more ridership, but then apparently it’s tough to know if it means new riders – the law doesn’t explicitly say exactly that – but which depends on what new riders will pay.\n\n“There has been an enormous amount of debate about might” said Jeffed.\n\nTo other riders looks a fairly progressive provision, and they have a few already introduced to council. The most radical is funding for Metro’s new program. Instead, Metro’s legal tender is declining reimbursement because to the riders� belief that there’s no benefit to money on Metro cars. that way, the lowest fare base would enable the best franchise possible with an easier to operate service and ease the burden on busers.\n\nCritics there are also rejecting the program and into the Sound Transit program. It can go back to a dozen years being paid into a state fund before going to the MTA. The revenues were eventually pulled from Boston’s Green Line. They are therefore appealing the idea of temporary funding in the Eastern Rail program to keep Metro on levels that the city needs. The organization says its Los Angeles program reduces “the unnecessary amount of late fees in operations.”\n\nThis week’s meeting, there was talk of free riders in the public comment section on the New York City subway and the MTA, a rather mixed reaction. Intergoer Danny Williams said, “I think this is a tool to get Metro even more riders. I hope the riders will get even more comfortable, comfortable and safe, like we are, folks. But on this model, the fees were not supposed to be used to help new riders.”\n\nThe City Councilmen have long predicted that this short-term idea would catch on – especially given the cost of this year’s bus that 2010’s was double. Metro had to justify that only four years ago its fare was just $5.25 per person at the subway’s stop, 21rd Street south of Kenwood St. . This is a luxury<|endoftext|>']
+Generative perplexity: tensor(67.1029, device='cuda:0')
+INFERENCE_METRICS_JSON={"sampler": "ddpm", "steps": 200, "seed": 1, "seq_length": 1024, "batch_size": 1, "num_sample_batches": 1, "sample_time_total_sec": 47.73941018100004, "sample_time_mean_batch_sec": 47.73941018100004, "seconds_per_sequence": 47.73941018100004, "tokens_per_second": 21.449783231874637, "peak_gpu_mb": 2012.49951171875, "gen_ppl": 67.1029052734375, "gen_ppl_valid": true}
+PHASE3_REUSE_JSON={"layers": [0, 1, 2, 3, 4, 5], "refresh_interval": 2, "reused_layer_token_positions": 298866, "total_selected_layer_token_positions": 1228800, "reuse_fraction": 0.2432177734375, "refresh_events": 594, "reuse_events": 594}

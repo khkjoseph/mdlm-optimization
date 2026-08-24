@@ -1,0 +1,226 @@
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/lightning/fabric/__init__.py:41: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/transformers/utils/hub.py:105: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+[DEV VERSION] Executing: /home/khkjoseph/mdlm/main.py
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+Seed set to 3
+CONFIG
+├── mode
+│   └── sample_eval                                                             
+├── diffusion
+│   └── absorbing_state                                                         
+├── backbone
+│   └── hf_dit                                                                  
+├── parameterization
+│   └── subs                                                                    
+├── time_conditioning
+│   └── False                                                                   
+├── T
+│   └── 0                                                                       
+├── subs_masking
+│   └── False                                                                   
+├── seed
+│   └── 3                                                                       
+├── loader
+│   └── global_batch_size: 1                                                    
+│       eval_global_batch_size: 1                                               
+│       batch_size: 1                                                           
+│       eval_batch_size: 1                                                      
+│       num_workers: 16                                                         
+│       pin_memory: true                                                        
+│                                                                               
+├── sampling
+│   └── predictor: ddpm                                                         
+│       steps: 100                                                              
+│       noise_removal: true                                                     
+│       num_sample_batches: 1                                                   
+│       num_sample_log: 2                                                       
+│       semi_ar: false                                                          
+│       stride_length: 1                                                        
+│       num_strides: 1                                                          
+│                                                                               
+├── training
+│   └── ema: 0.9999                                                             
+│       antithetic_sampling: true                                               
+│       importance_sampling: false                                              
+│       sampling_eps: 0.001                                                     
+│       change_of_variables: false                                              
+│                                                                               
+├── eval
+│   └── checkpoint_path: /home/khkjoseph/mdlm/checkpoints/mdlm-owt              
+│       disable_ema: false                                                      
+│       compute_generative_perplexity: false                                    
+│       perplexity_batch_size: 8                                                
+│       compute_perplexity_on_sanity: false                                     
+│       gen_ppl_eval_model_name_or_path: gpt2-large                             
+│       generate_samples: true                                                  
+│                                                                               
+├── optim
+│   └── weight_decay: 0                                                         
+│       lr: 0.0003                                                              
+│       beta1: 0.9                                                              
+│       beta2: 0.999                                                            
+│       eps: 1.0e-08                                                            
+│                                                                               
+├── trainer
+│   └── _target_: lightning.Trainer                                             
+│       accelerator: cuda                                                       
+│       num_nodes: 1                                                            
+│       devices: 1                                                              
+│       accumulate_grad_batches: 1                                              
+│       gradient_clip_val: 1.0                                                  
+│       precision: bf16                                                         
+│       num_sanity_val_steps: 2                                                 
+│       max_steps: 1000000                                                      
+│       log_every_n_steps: 10                                                   
+│       limit_train_batches: 1.0                                                
+│       limit_val_batches: 1.0                                                  
+│       val_check_interval: 10000                                               
+│                                                                               
+├── wandb
+│   └── project: text-diffusion                                                 
+│       notes: Mulan for text                                                   
+│       group: null                                                             
+│       job_type: null                                                          
+│       name: null                                                              
+│       id: None_3                                                              
+│       tags:                                                                   
+│       - loglinear                                                             
+│       - openwebtext-train                                                     
+│       - openwebtext-valid                                                     
+│       offline: true                                                           
+│                                                                               
+├── checkpointing
+│   └── save_dir: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.23/1805
+│       resume_from_ckpt: true                                                  
+│       resume_ckpt_path: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08
+│                                                                               
+├── callbacks
+│   └── checkpoint_every_n_steps:                                               
+│         _target_: lightning.pytorch.callbacks.ModelCheckpoint                 
+│         save_top_k: -1                                                        
+│         save_last: true                                                       
+│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.23/180
+│         verbose: true                                                         
+│         auto_insert_metric_name: false                                        
+│         every_n_train_steps: 500                                              
+│       checkpoint_monitor:                                                     
+│         _target_: lightning.pytorch.callbacks.ModelCheckpoint                 
+│         monitor: val/nll                                                      
+│         mode: min                                                             
+│         save_top_k: 1                                                         
+│         save_last: false                                                      
+│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.23/180
+│         filename: best                                                        
+│         auto_insert_metric_name: false                                        
+│         verbose: true                                                         
+│       learning_rate_monitor:                                                  
+│         _target_: lightning.pytorch.callbacks.LearningRateMonitor             
+│         logging_interval: step                                                
+│                                                                               
+├── data
+│   └── train: openwebtext-train                                                
+│       valid: openwebtext-valid                                                
+│       tokenizer_name_or_path: gpt2                                            
+│       cache_dir: /home/khkjoseph/.cache/mdlm/data                             
+│       wrap: true                                                              
+│       streaming: false                                                        
+│                                                                               
+├── model
+│   └── name: small                                                             
+│       type: ddit                                                              
+│       hidden_size: 768                                                        
+│       cond_dim: 128                                                           
+│       length: 1024                                                            
+│       n_blocks: 12                                                            
+│       n_heads: 12                                                             
+│       scale_by_sigma: true                                                    
+│       dropout: 0.1                                                            
+│       tie_word_embeddings: false                                              
+│                                                                               
+├── strategy
+│   └── _target_: lightning.pytorch.strategies.DDPStrategy                      
+│       find_unused_parameters: false                                           
+│                                                                               
+├── noise
+│   └── type: loglinear                                                         
+│       sigma_min: 0.0001                                                       
+│       sigma_max: 20                                                           
+│                                                                               
+└── lr_scheduler
+    └── _target_: transformers.get_constant_schedule_with_warmup                
+        num_warmup_steps: 2500                                                  
+                                                                                
+[2026-08-23 18:05:22,822][__main__][INFO] - Generating samples.
+[StaleHiddenReuse] layers=[0, 1, 2, 3, 4, 5], refresh_interval=2
+Text samples: ['<|endoftext|> nature of Facebook/Facebook promotions is that disgcomed digital ads have no value, however I expect the premium to be around $2 for people who buy digital and buy third place titles or at other publishers, at $3 for iPad ($1.20) titles. But those are expensive to see. Sometimes BuzzFeed titles are stored largely on computers, perhaps forcing advertisers to triage/earn.\n\nFacebook’s investors like news prices and speed, comparable to the price paid in algorithm Prices, perhaps more for searchers. Pages have been added for it offers a hot search feature for specific news items, followed links by interests, such as liking shares, commenting on posts or following the first link on Facebook’s “ or� page. The iTunes and App store also includes services that also are watching snippets. On YouTube, the service appears to be required as “Current Buzz Media Buzz.”\n\nBook’s writers, which featured a mix of reliable news and sources, protest on Twitter a hiccup, Microsoft’s near gaming the Firewall. That got it on the front page.\n\nI recall a feature filling my diary hours getting reported “The Breaking the Blood,” one of Wilson’s top 20 Huffington Post writers annoyed by the possible impact of the site from Russian meddling and its leakers, as such. “The funny thing they were trying to reach to the people who was going to retaliate before reading the first stories,” Wilson said. “They did an investigation of all major media properties which had absolutely nothing to do with this. So I’t shocked.”\n\nI became a fan of Ant-Man, RoboCop, hot female-busters films, and a mining trash factory in Tennessee and the Feds, according to fellow fan and Mark Evan Abramodsky, a Nebraska fan who in 2010 wrote a post about the novel “The Colossal Person.”\n\nI also participated in local protests and elections, specifically [and] created a Reddit petition to take down a Vancouver Tea Party (vanodsky said). I think those online actions are important for people and I usually don’t talk about them, but even the most sincere inspiration came from Brian Fioretti, the site’s most popular president, who said me “everyone knows I can do much more [than that] I can.”\n\nThe careful analysis of real-world Facebook fans are always welcome and welcoming. When I met a group of my political celebrities in person, Matt Fosder combed it out, asked a lengthier, and thoughtful question about agreement. He was The Burgoon Friendly, and kept only the “photos of more popular Facebookers” He was also a big VR fan himself, and didn’t hesitate to shake up Facebook More friends and write posts and rants with characters more personalized than select men.\n\nHis platform was quick to get going, way to a level the company seems comfortable with today. About 75% of the posts he wrote to people other than gay and lesbians were posts about the alt-right, meaning that most of the Wikipedia traffic of other sites like Buzzfeed was mostly Trump posts about Trump.\n\nThis is true, more apparent. In the 2013 Survival Daily Underground feature, Wilson said people became desperate to see a major story breaking on the site as the traffic from Twitter had gone down – when torrent of news is “football far subside and political explodes.” When Wilson saw this pace of his site followers, he said, “we realized that you had signed up to be totally interesting feed for us.”\n\nInrary to appearances, each of the instagram publishers shares the same spirit as Sam“Sam,,” the Kernel co-founder and Max Palmer said, “It’s there is a human touch at the core. For example, there’s no push to add more media value, and we still praise it and it allows people to like what they like, because from this early engagement we showed that we personally recognize Trump. You’re told a friend over dislikes on a whim or wants to post news or problematic things, and others have the choice to post those things: Paste preference in comments below.”\n\nBut most importantly, for people gets to represent your account’s followers a specific way. Look at voters Trump appeals you and they invariably over reach out on social media. With people you first posted from and then added to your account comes a result that continues to grow your Instagram brand.<|endoftext|>Shared Connect 2 is allowing people to connect anonymously using women and queer friends by embracing technology and “accelerating” set at All-In.\n\nYes, but staying out of mainstream community will be enforced online and off often, too.\n\nReyn next to users’ name as well as their personal information and be used<|endoftext|>']
+Generative perplexity: tensor(98.8321, device='cuda:0')
+INFERENCE_METRICS_JSON={"sampler": "ddpm", "steps": 100, "seed": 3, "seq_length": 1024, "batch_size": 1, "num_sample_batches": 1, "sample_time_total_sec": 24.369991352999932, "sample_time_mean_batch_sec": 24.369991352999932, "seconds_per_sequence": 24.369991352999932, "tokens_per_second": 42.018890576009426, "peak_gpu_mb": 2012.4990234375, "gen_ppl": 98.83214569091797, "gen_ppl_valid": true}
+PHASE3_REUSE_JSON={"layers": [0, 1, 2, 3, 4, 5], "refresh_interval": 2, "reused_layer_token_positions": 146028, "total_selected_layer_token_positions": 614400, "reuse_fraction": 0.23767578125, "refresh_events": 294, "reuse_events": 294}

@@ -167,6 +167,47 @@ def generate_samples(config, logger, tokenizer):
       representation_collector.register()
   
   model.gen_ppl_metric.reset()
+  # =========================================================
+  # Phase 3: stale hidden-state reuse experiment
+  # =========================================================
+
+  stale_reuse = None
+
+  if os.environ.get(
+      "MDLM_STALE_REUSE",
+      "0"
+  ) == "1":
+
+      from scripts.stale_hidden_reuse import (
+          StaleHiddenReuse
+      )
+
+      layer_string = os.environ.get(
+          "MDLM_STALE_REUSE_LAYERS",
+          ""
+      )
+
+      layers = [
+          int(x)
+          for x in layer_string.split(",")
+          if x.strip() != ""
+      ]
+
+      refresh_interval = int(
+          os.environ.get(
+              "MDLM_STALE_REUSE_INTERVAL",
+              "2"
+          )
+      )
+
+      stale_reuse = StaleHiddenReuse(
+          diffusion_model=model,
+          num_steps=config.sampling.steps,
+          layers=layers,
+          refresh_interval=refresh_interval,
+      )
+
+      stale_reuse.register()
 
   if config.eval.disable_ema:
     logger.info('Disabling EMA.')
@@ -303,6 +344,17 @@ def generate_samples(config, logger, tokenizer):
   if representation_collector is not None:
     representation_collector.save()
     representation_collector.remove()
+  
+  if stale_reuse is not None:
+
+      reuse_summary = stale_reuse.summary()
+
+      print(
+          "PHASE3_REUSE_JSON="
+          + json.dumps(reuse_summary)
+      )
+
+      stale_reuse.remove()
 
   return text_samples
 
