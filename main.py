@@ -321,7 +321,7 @@ def generate_samples(config, logger, tokenizer):
       "0"
   ) == "1":
 
-      from scripts.phase4_selective_refresh import (
+      from scripts.phase4a_selective_refresh import (
           SelectiveBidirectionalRefresh
       )
 
@@ -382,6 +382,72 @@ def generate_samples(config, logger, tokenizer):
     raise RuntimeError(
         "Run Phase 3 and Phase 4 separately."
     )
+
+  # =========================================================
+  # Phase 5:
+  # hybrid stock-dense -> selective refresh
+  # =========================================================
+
+  phase5 = None
+
+  if (
+      os.environ.get(
+          "MDLM_PHASE5",
+          "0"
+      )
+      == "1"
+  ):
+
+      from scripts.phase5_hybrid_refresh import (
+          HybridSelectiveRefresh
+      )
+
+      phase5 = HybridSelectiveRefresh(
+          diffusion_model=model,
+
+          num_steps=config.sampling.steps,
+
+          selective_start_frac=float(
+              os.environ.get(
+                  "MDLM_PHASE5_START_FRAC",
+                  "0.75"
+              )
+          ),
+
+          refresh_interval=int(
+              os.environ.get(
+                  "MDLM_PHASE5_REFRESH_INTERVAL",
+                  "2"
+              )
+          ),
+
+          grace_steps=int(
+              os.environ.get(
+                  "MDLM_PHASE5_GRACE_STEPS",
+                  "1"
+              )
+          ),
+
+          trace_csv=os.environ.get(
+              "MDLM_PHASE5_TRACE_CSV",
+              None
+          ),
+      )
+
+      phase5.install()
+
+  if (
+      phase5 is not None
+      and (
+          phase4 is not None
+          or phase3a_reuse is not None
+          or phase3b_reuse is not None
+      )
+  ):
+      raise RuntimeError(
+          "Do not combine Phase 5 "
+          "with Phase 3/4 interventions."
+      )
 
   if config.eval.disable_ema:
     logger.info('Disabling EMA.')
@@ -552,6 +618,17 @@ def generate_samples(config, logger, tokenizer):
     )
 
     phase4.remove()
+
+  if phase5 is not None:
+
+    print(
+        "PHASE5_METRICS_JSON="
+        + json.dumps(
+            phase5.summary()
+        )
+    )
+
+    phase5.remove()
 
   return text_samples
 
