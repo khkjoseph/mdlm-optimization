@@ -1,76 +1,3 @@
-/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/lightning/fabric/__init__.py:41: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
-/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/transformers/utils/hub.py:105: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
-  warnings.warn(
-[DEV VERSION] Executing: /home/khkjoseph/mdlm/main.py
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
-Seed set to 2
 CONFIG
 ├── mode
 │   └── sample_eval                                                                                                            
@@ -87,7 +14,7 @@ CONFIG
 ├── subs_masking
 │   └── False                                                                                                                  
 ├── seed
-│   └── 2                                                                                                                      
+│   └── 1                                                                                                                      
 ├── loader
 │   └── global_batch_size: 1                                                                                                   
 │       eval_global_batch_size: 1                                                                                              
@@ -150,7 +77,7 @@ CONFIG
 │       group: null                                                                                                            
 │       job_type: null                                                                                                         
 │       name: null                                                                                                             
-│       id: None_2                                                                                                             
+│       id: None_1                                                                                                             
 │       tags:                                                                                                                  
 │       - loglinear                                                                                                            
 │       - openwebtext-train                                                                                                    
@@ -158,16 +85,16 @@ CONFIG
 │       offline: true                                                                                                          
 │                                                                                                                              
 ├── checkpointing
-│   └── save_dir: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/153249                                             
+│   └── save_dir: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/153409                                             
 │       resume_from_ckpt: true                                                                                                 
-│       resume_ckpt_path: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/153249/checkpoints/last.ckpt               
+│       resume_ckpt_path: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/153409/checkpoints/last.ckpt               
 │                                                                                                                              
 ├── callbacks
 │   └── checkpoint_every_n_steps:                                                                                              
 │         _target_: lightning.pytorch.callbacks.ModelCheckpoint                                                                
 │         save_top_k: -1                                                                                                       
 │         save_last: true                                                                                                      
-│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/153249/checkpoints                                
+│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/153409/checkpoints                                
 │         verbose: true                                                                                                        
 │         auto_insert_metric_name: false                                                                                       
 │         every_n_train_steps: 500                                                                                             
@@ -177,7 +104,7 @@ CONFIG
 │         mode: min                                                                                                            
 │         save_top_k: 1                                                                                                        
 │         save_last: false                                                                                                     
-│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/153249/checkpoints                                
+│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/153409/checkpoints                                
 │         filename: best                                                                                                       
 │         auto_insert_metric_name: false                                                                                       
 │         verbose: true                                                                                                        
@@ -218,7 +145,3 @@ CONFIG
     └── _target_: transformers.get_constant_schedule_with_warmup                                                               
         num_warmup_steps: 2500                                                                                                 
                                                                                                                                
-[2026-08-25 15:32:49,802][__main__][INFO] - Generating samples.
-Text samples: ['<|endoftext|> Twitch, they obviously have the desire to grow, due to TF2 giving them “episode” to gain a stage preparation.\n\nPlayground\n\nPlayer\n\nAdryan Plex: He has been on ground with Solo Wolves for the time being. At almost, the most recent change to matchless teams was the change to deviaored matches, like pm2vs4nuzz. Starts on Spot:\n\nAker\n\nFinally following up, Kuhylan Promotnet has picked up the skilled play scene with his newest Ukrussian program XUvyasha Gaming.\n\nPro Svenox of the popular KatveX Gaming, WiN has announced they have opened ranks with Counter Logic Gaming Players with the expectation of fully professionalized Wolves after WH raids back. Also, after trial, the Ukrainian (U.K.-based, Russian) Prirevaltite is now qualified to pick with Wolves. Skill check of Azureor makes gauntletter to start on TSM pro bench, Picking favoritism to NA Solo Wolves regular.\n\nAs always, none of the roster names we’re sharing as they are not in verified places. I can soon find extra info on Mod 7 page when they bring back my series.<|endoftext|>It\'s certainly not just college sports fans: The second-ranked volleyball team in its class at the team championships at Oregon USA visited Oklahoma and Oklahoma was hot on its heels.\n\nAnd now with the 10th-ranked girls competitive sports program, there\'s Tama Sports is stepping up. Through the early part of the year the group is offering massive discounts for games and yoga classes.\n\nThe based out of Chicago, has found a most needed\n\ncollege in recent years. In 2011 there\'s been 39 competitive men who\'ve found 47 competitive women in the program. That\'s right ... ladies, when you dig it out.\n\nAnd college programs aimed at males attracted not only female applicants, but a change for sex is not just one that is on the boys, but taken into consideration for years to come.\n\nTalking to Jeffery Sohn, vice president of women education for Tama, explained this perspective.\n\n"The goal is that parents can treat student kids as happy, Tama kids can learn the right way, and be content," he said.\n\nAnd Sohn\'s wife, Diana, is on loan payments and is trying to deposit some money each month that Mom Sell (s) Spits at an outdoor fishnet store who\'s supporting maintenance.\n\n"I think because they\'re saying that so little work has been done for sex in education forever, that they\'re not taking sex very seriously," Whig Frombit said in an interview with the former K-V volleyball coach. "... more of us can make sure that all schools are open for sex."\n\nTama (11-5) is so committed to its school in a 13-mannormal starting this fall) that they started setting up some adult tapountains at sports.com the late Vanderbilt President Bee Bey. Students can learn tons of interesting things about themselves, which contribute to both their fees and career goals.\n\nHere\'s the story from Tama\'s website\n\nScreenshot from video at news.com/MattWesley17<|endoftext|>Introduction\n\nSmall Business magazine (N) reported Sunday that the founder and CEO of David Jones, USA took a humiliating retort from Donald Trump, who recently admitted he has become skeptical of the appointees of Attorney General Eric Holder and blasted him for attacks on homeowners and the mortgage loan reform, whose failed narrative started in April 2008. “He also said we did what we had to do in fighting the town whose foreclosure reform law would leave the stock of real estate looking for better-paying home loans.\n\n“It’s a while since they’ve really bothered mortgage reform. They’ve made excuses about it for years,” said Rod Swain, the former New Jersey governor who took over and continued his old repackaging Wall Street Reform agenda. “We need to rehash what the heart of the bad problem in this country is by pretending that we don’t actually understand the fact that we’ve got homeowners at risk.” Swain also told Trump the public certainly would have rallied around the effort: “It’s more than just us we give more to the mob than I did.”\n\nStill, Trump spoke to Swain, as if he’s speaking of a community devoid of his official accomplishments of “women entrepreneurship and banking reform.”\n\n“I said we wanted to start the careers of women. Here is where women work,” Swain said. “You could walk up up the ladder, but you couldn’t hold a street square.”\n\n“We couldn’t rule Wall Street business, by just being in there how the people know to<|endoftext|>']
-Generative perplexity: tensor(85.2540, device='cuda:0')
-INFERENCE_METRICS_JSON={"sampler": "ddpm", "steps": 100, "seed": 2, "seq_length": 1024, "batch_size": 1, "num_sample_batches": 1, "sample_time_total_sec": 24.28678510300233, "sample_time_mean_batch_sec": 24.28678510300233, "seconds_per_sequence": 24.28678510300233, "tokens_per_second": 42.16284681801764, "peak_gpu_mb": 1993.9775390625, "gen_ppl": 85.25398254394531, "gen_ppl_valid": true}
