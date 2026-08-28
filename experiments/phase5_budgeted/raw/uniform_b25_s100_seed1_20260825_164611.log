@@ -1,0 +1,226 @@
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/lightning/fabric/__init__.py:41: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/transformers/utils/hub.py:105: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+[DEV VERSION] Executing: /home/khkjoseph/mdlm/main.py
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+Seed set to 1
+CONFIG
+├── mode
+│   └── sample_eval                                                                                                            
+├── diffusion
+│   └── absorbing_state                                                                                                        
+├── backbone
+│   └── hf_dit                                                                                                                 
+├── parameterization
+│   └── subs                                                                                                                   
+├── time_conditioning
+│   └── False                                                                                                                  
+├── T
+│   └── 0                                                                                                                      
+├── subs_masking
+│   └── False                                                                                                                  
+├── seed
+│   └── 1                                                                                                                      
+├── loader
+│   └── global_batch_size: 1                                                                                                   
+│       eval_global_batch_size: 1                                                                                              
+│       batch_size: 1                                                                                                          
+│       eval_batch_size: 1                                                                                                     
+│       num_workers: 16                                                                                                        
+│       pin_memory: true                                                                                                       
+│                                                                                                                              
+├── sampling
+│   └── predictor: ddpm                                                                                                        
+│       steps: 100                                                                                                             
+│       noise_removal: true                                                                                                    
+│       num_sample_batches: 1                                                                                                  
+│       num_sample_log: 2                                                                                                      
+│       semi_ar: false                                                                                                         
+│       stride_length: 1                                                                                                       
+│       num_strides: 1                                                                                                         
+│                                                                                                                              
+├── training
+│   └── ema: 0.9999                                                                                                            
+│       antithetic_sampling: true                                                                                              
+│       importance_sampling: false                                                                                             
+│       sampling_eps: 0.001                                                                                                    
+│       change_of_variables: false                                                                                             
+│                                                                                                                              
+├── eval
+│   └── checkpoint_path: /home/khkjoseph/mdlm/checkpoints/mdlm-owt                                                             
+│       disable_ema: false                                                                                                     
+│       compute_generative_perplexity: false                                                                                   
+│       perplexity_batch_size: 8                                                                                               
+│       compute_perplexity_on_sanity: false                                                                                    
+│       gen_ppl_eval_model_name_or_path: gpt2-large                                                                            
+│       generate_samples: true                                                                                                 
+│                                                                                                                              
+├── optim
+│   └── weight_decay: 0                                                                                                        
+│       lr: 0.0003                                                                                                             
+│       beta1: 0.9                                                                                                             
+│       beta2: 0.999                                                                                                           
+│       eps: 1.0e-08                                                                                                           
+│                                                                                                                              
+├── trainer
+│   └── _target_: lightning.Trainer                                                                                            
+│       accelerator: cuda                                                                                                      
+│       num_nodes: 1                                                                                                           
+│       devices: 1                                                                                                             
+│       accumulate_grad_batches: 1                                                                                             
+│       gradient_clip_val: 1.0                                                                                                 
+│       precision: bf16                                                                                                        
+│       num_sanity_val_steps: 2                                                                                                
+│       max_steps: 1000000                                                                                                     
+│       log_every_n_steps: 10                                                                                                  
+│       limit_train_batches: 1.0                                                                                               
+│       limit_val_batches: 1.0                                                                                                 
+│       val_check_interval: 10000                                                                                              
+│                                                                                                                              
+├── wandb
+│   └── project: text-diffusion                                                                                                
+│       notes: Mulan for text                                                                                                  
+│       group: null                                                                                                            
+│       job_type: null                                                                                                         
+│       name: null                                                                                                             
+│       id: None_1                                                                                                             
+│       tags:                                                                                                                  
+│       - loglinear                                                                                                            
+│       - openwebtext-train                                                                                                    
+│       - openwebtext-valid                                                                                                    
+│       offline: true                                                                                                          
+│                                                                                                                              
+├── checkpointing
+│   └── save_dir: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/164619                                             
+│       resume_from_ckpt: true                                                                                                 
+│       resume_ckpt_path: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/164619/checkpoints/last.ckpt               
+│                                                                                                                              
+├── callbacks
+│   └── checkpoint_every_n_steps:                                                                                              
+│         _target_: lightning.pytorch.callbacks.ModelCheckpoint                                                                
+│         save_top_k: -1                                                                                                       
+│         save_last: true                                                                                                      
+│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/164619/checkpoints                                
+│         verbose: true                                                                                                        
+│         auto_insert_metric_name: false                                                                                       
+│         every_n_train_steps: 500                                                                                             
+│       checkpoint_monitor:                                                                                                    
+│         _target_: lightning.pytorch.callbacks.ModelCheckpoint                                                                
+│         monitor: val/nll                                                                                                     
+│         mode: min                                                                                                            
+│         save_top_k: 1                                                                                                        
+│         save_last: false                                                                                                     
+│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/164619/checkpoints                                
+│         filename: best                                                                                                       
+│         auto_insert_metric_name: false                                                                                       
+│         verbose: true                                                                                                        
+│       learning_rate_monitor:                                                                                                 
+│         _target_: lightning.pytorch.callbacks.LearningRateMonitor                                                            
+│         logging_interval: step                                                                                               
+│                                                                                                                              
+├── data
+│   └── train: openwebtext-train                                                                                               
+│       valid: openwebtext-valid                                                                                               
+│       tokenizer_name_or_path: gpt2                                                                                           
+│       cache_dir: /home/khkjoseph/.cache/mdlm/data                                                                            
+│       wrap: true                                                                                                             
+│       streaming: false                                                                                                       
+│                                                                                                                              
+├── model
+│   └── name: small                                                                                                            
+│       type: ddit                                                                                                             
+│       hidden_size: 768                                                                                                       
+│       cond_dim: 128                                                                                                          
+│       length: 1024                                                                                                           
+│       n_blocks: 12                                                                                                           
+│       n_heads: 12                                                                                                            
+│       scale_by_sigma: true                                                                                                   
+│       dropout: 0.1                                                                                                           
+│       tie_word_embeddings: false                                                                                             
+│                                                                                                                              
+├── strategy
+│   └── _target_: lightning.pytorch.strategies.DDPStrategy                                                                     
+│       find_unused_parameters: false                                                                                          
+│                                                                                                                              
+├── noise
+│   └── type: loglinear                                                                                                        
+│       sigma_min: 0.0001                                                                                                      
+│       sigma_max: 20                                                                                                          
+│                                                                                                                              
+└── lr_scheduler
+    └── _target_: transformers.get_constant_schedule_with_warmup                                                               
+        num_warmup_steps: 2500                                                                                                 
+                                                                                                                               
+[2026-08-25 16:46:19,642][__main__][INFO] - Generating samples.
+[Phase5-BudgetedRefresh] mode=uniform, budget=0.25, grace=1
+Text samples: ['<|endoftext|> roads including normal cycle or cross travel way, are also blocked roads\n\nThe idea of those barriers is hugely controversial and controversial because of the safer manner the bicycles travel around the UK is an important reason why certain regulation set them. This approach of the regulations is frustrating to cyclists making use of many roadways and crossing the roads only.\n\nAdding a\n\nAlthough not everyone is in use to large traffic flow and without the horrors caused by a bus blown by people we must improve our road infrastructure, so we want to check as many possibilities of a future by investing in safety and group infrastructure\n\nWhat we say\n\nMeans any rules, we should note the vast majority of cyclists are using attitude of the rules, the greatest % on their standard routes, they have suffered serious injuries in almost all cases and so vulnerable in conditions that could hurt the idea of vehicles involved\n\nCycles launch more than fifteen times more emergency vehicles (excluding emergency buses), and as it is an insurance issue it is not surprising the most serious of injuries are bus driver accidents.\n\nWhat we wish it was not for\n\nNew law now should this law also includes the latter be enforced all the time from the users government in a similar direction it would\n\n\n\nSafety Sky\n\nThe other websites we try to contact on this page.<|endoftext|>There are things here that have nothing to do with the city of the city of Petersburghov. Petersburgeazzush claims that all these issues were riders issues, so no they weren’t. First, the bike hosting organization solves the situation in the same way, and the person in it matters. *Another, as Fischer notes in the beginning of the article, they are actually beefing the bikes with heavy harnesses*:\n\n“I heard that quite a lot of people weren’t understanding enough of how to stop a riding down a wall, should have fallen, fallen into a wall,” he says. “So soon of the guy to this here, like, ‘A Charlie?’ I said, ‘Do you kick me back up?’ He hit me up hard again. And this guy is saying, one way: and said, ‘No, don’t kick me back! I said ‘a Charlie’.’ I think the words were between the two of us, and\n\nso I think that I hope that when people are used to a position that will use riders as a guide, that cycling becomes less fun for a spectator. The one who kicks back much more, will end up behind the for 3 meters of cycling, and the ride becomes less of best…and for cycling in the beginning, there have to be regulations that help to make riders more careful.\n\nRadoval has an organization set up to B-igns to promote the extreme athletes. But he said when we have targeted such concentration, we must mandate cycling safe\n\n: “When it comes to maintaining this event, if those events produce riders are at risk, then of it would be a responsibility to them …it would throw off that design,” Radoval continues, giving us an excellent example of how this might be condensed into one point: “To other people who often go to these events and they have a risk experience, and, ‘Hiding is okay,’ it’s a risk. It’s a risk, especially to the people who ride with riders, and it’s very a risk. So, allowing people to avoid the risks that they would if riders had to deal with is a good thing, and ease the burden municipality caters to when the ambulances are full…it does fit into the problem for them. It does throw back the issue of riders getting sucked into accidents continuum (action) of the city. The mistake of the cycling organizers has been to accept it as to blame. I hate the idea that these people are not avoiding the danger…they’re trying the opposite option because we don’t want people to crash when people are cycling, and we have riders who are being placed in risk of further crashes. I think there are lots of comments coming from the public. I don’t know about you.”\n\nA reaction from algoer in that statement: “I think this may have taken it far too far for some…We are going to continue to invite people to keep cycling in Sochi, but we should bring support to cycling being reserved the right for cities to have their own protection and not cyclists and riders.”\n\nThere is the question of how any of this happens next year. Fischer commented on – and given the priority – this year the RX class went to Sweden. Fischer said, “This seems to be the only place that felt like it was available where everyone knew where the bike could be made”. Others asked Fischer about the south-side’s visitors pool: “<|endoftext|>']
+Generative perplexity: tensor(61.7486, device='cuda:0')
+INFERENCE_METRICS_JSON={"sampler": "ddpm", "steps": 100, "seed": 1, "seq_length": 1024, "batch_size": 1, "num_sample_batches": 1, "sample_time_total_sec": 25.15686991599796, "sample_time_mean_batch_sec": 25.15686991599796, "seconds_per_sequence": 25.15686991599796, "tokens_per_second": 40.70458699429891, "peak_gpu_mb": 2174.4970703125, "gen_ppl": 61.748626708984375, "gen_ppl_valid": true}
+PHASE5_METRICS_JSON={"mode": "uniform", "budget": 0.25, "n_model_forwards": 101, "mean_active_fraction": 0.6511544709158416, "actual_optional_refresh_fraction": 0.2500259837445694, "transformer_compute_reduction": 0.34884552908415845, "total_compute_reduction": 0.25429417921568453, "mean_refreshed_sensitivity": 0.40222683530096465, "mean_skipped_sensitivity": 0.4022800996501504}

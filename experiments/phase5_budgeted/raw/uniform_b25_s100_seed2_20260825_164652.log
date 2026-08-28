@@ -1,0 +1,226 @@
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/lightning/fabric/__init__.py:41: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+/home/khkjoseph/miniconda3/envs/mdlm/lib/python3.9/site-packages/transformers/utils/hub.py:105: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+[DEV VERSION] Executing: /home/khkjoseph/mdlm/main.py
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+ANTLR runtime and generated code versions disagree: 4.7.2!=4.9.3
+Seed set to 2
+CONFIG
+├── mode
+│   └── sample_eval                                                                                                            
+├── diffusion
+│   └── absorbing_state                                                                                                        
+├── backbone
+│   └── hf_dit                                                                                                                 
+├── parameterization
+│   └── subs                                                                                                                   
+├── time_conditioning
+│   └── False                                                                                                                  
+├── T
+│   └── 0                                                                                                                      
+├── subs_masking
+│   └── False                                                                                                                  
+├── seed
+│   └── 2                                                                                                                      
+├── loader
+│   └── global_batch_size: 1                                                                                                   
+│       eval_global_batch_size: 1                                                                                              
+│       batch_size: 1                                                                                                          
+│       eval_batch_size: 1                                                                                                     
+│       num_workers: 16                                                                                                        
+│       pin_memory: true                                                                                                       
+│                                                                                                                              
+├── sampling
+│   └── predictor: ddpm                                                                                                        
+│       steps: 100                                                                                                             
+│       noise_removal: true                                                                                                    
+│       num_sample_batches: 1                                                                                                  
+│       num_sample_log: 2                                                                                                      
+│       semi_ar: false                                                                                                         
+│       stride_length: 1                                                                                                       
+│       num_strides: 1                                                                                                         
+│                                                                                                                              
+├── training
+│   └── ema: 0.9999                                                                                                            
+│       antithetic_sampling: true                                                                                              
+│       importance_sampling: false                                                                                             
+│       sampling_eps: 0.001                                                                                                    
+│       change_of_variables: false                                                                                             
+│                                                                                                                              
+├── eval
+│   └── checkpoint_path: /home/khkjoseph/mdlm/checkpoints/mdlm-owt                                                             
+│       disable_ema: false                                                                                                     
+│       compute_generative_perplexity: false                                                                                   
+│       perplexity_batch_size: 8                                                                                               
+│       compute_perplexity_on_sanity: false                                                                                    
+│       gen_ppl_eval_model_name_or_path: gpt2-large                                                                            
+│       generate_samples: true                                                                                                 
+│                                                                                                                              
+├── optim
+│   └── weight_decay: 0                                                                                                        
+│       lr: 0.0003                                                                                                             
+│       beta1: 0.9                                                                                                             
+│       beta2: 0.999                                                                                                           
+│       eps: 1.0e-08                                                                                                           
+│                                                                                                                              
+├── trainer
+│   └── _target_: lightning.Trainer                                                                                            
+│       accelerator: cuda                                                                                                      
+│       num_nodes: 1                                                                                                           
+│       devices: 1                                                                                                             
+│       accumulate_grad_batches: 1                                                                                             
+│       gradient_clip_val: 1.0                                                                                                 
+│       precision: bf16                                                                                                        
+│       num_sanity_val_steps: 2                                                                                                
+│       max_steps: 1000000                                                                                                     
+│       log_every_n_steps: 10                                                                                                  
+│       limit_train_batches: 1.0                                                                                               
+│       limit_val_batches: 1.0                                                                                                 
+│       val_check_interval: 10000                                                                                              
+│                                                                                                                              
+├── wandb
+│   └── project: text-diffusion                                                                                                
+│       notes: Mulan for text                                                                                                  
+│       group: null                                                                                                            
+│       job_type: null                                                                                                         
+│       name: null                                                                                                             
+│       id: None_2                                                                                                             
+│       tags:                                                                                                                  
+│       - loglinear                                                                                                            
+│       - openwebtext-train                                                                                                    
+│       - openwebtext-valid                                                                                                    
+│       offline: true                                                                                                          
+│                                                                                                                              
+├── checkpointing
+│   └── save_dir: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/164658                                             
+│       resume_from_ckpt: true                                                                                                 
+│       resume_ckpt_path: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/164658/checkpoints/last.ckpt               
+│                                                                                                                              
+├── callbacks
+│   └── checkpoint_every_n_steps:                                                                                              
+│         _target_: lightning.pytorch.callbacks.ModelCheckpoint                                                                
+│         save_top_k: -1                                                                                                       
+│         save_last: true                                                                                                      
+│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/164658/checkpoints                                
+│         verbose: true                                                                                                        
+│         auto_insert_metric_name: false                                                                                       
+│         every_n_train_steps: 500                                                                                             
+│       checkpoint_monitor:                                                                                                    
+│         _target_: lightning.pytorch.callbacks.ModelCheckpoint                                                                
+│         monitor: val/nll                                                                                                     
+│         mode: min                                                                                                            
+│         save_top_k: 1                                                                                                        
+│         save_last: false                                                                                                     
+│         dirpath: /home/khkjoseph/mdlm/outputs/openwebtext-train/2026.08.25/164658/checkpoints                                
+│         filename: best                                                                                                       
+│         auto_insert_metric_name: false                                                                                       
+│         verbose: true                                                                                                        
+│       learning_rate_monitor:                                                                                                 
+│         _target_: lightning.pytorch.callbacks.LearningRateMonitor                                                            
+│         logging_interval: step                                                                                               
+│                                                                                                                              
+├── data
+│   └── train: openwebtext-train                                                                                               
+│       valid: openwebtext-valid                                                                                               
+│       tokenizer_name_or_path: gpt2                                                                                           
+│       cache_dir: /home/khkjoseph/.cache/mdlm/data                                                                            
+│       wrap: true                                                                                                             
+│       streaming: false                                                                                                       
+│                                                                                                                              
+├── model
+│   └── name: small                                                                                                            
+│       type: ddit                                                                                                             
+│       hidden_size: 768                                                                                                       
+│       cond_dim: 128                                                                                                          
+│       length: 1024                                                                                                           
+│       n_blocks: 12                                                                                                           
+│       n_heads: 12                                                                                                            
+│       scale_by_sigma: true                                                                                                   
+│       dropout: 0.1                                                                                                           
+│       tie_word_embeddings: false                                                                                             
+│                                                                                                                              
+├── strategy
+│   └── _target_: lightning.pytorch.strategies.DDPStrategy                                                                     
+│       find_unused_parameters: false                                                                                          
+│                                                                                                                              
+├── noise
+│   └── type: loglinear                                                                                                        
+│       sigma_min: 0.0001                                                                                                      
+│       sigma_max: 20                                                                                                          
+│                                                                                                                              
+└── lr_scheduler
+    └── _target_: transformers.get_constant_schedule_with_warmup                                                               
+        num_warmup_steps: 2500                                                                                                 
+                                                                                                                               
+[2026-08-25 16:46:58,675][__main__][INFO] - Generating samples.
+[Phase5-BudgetedRefresh] mode=uniform, budget=0.25, grace=1
+Text samples: ['<|endoftext|> nasty wreckers dealing with the desire to improve their balance.\n\nThe potential “Team RO” gain from sustained preparation damage\n\nPlayoffs\n\nStar\n\nAdryanx: He is taking firm ground with various changes for the time being. At SSG in a recent LPL match, there was a change to his “notable build on 3vs4 interactions” list on Spot.\n\nTriker\n\nThe next up, Kuwatt Promenade AhHai representing DotG Starsports, newest quadralling program SnUvyG Gaming.\n\nProbed League of Legends’ EnX Gaming, a player debut announced last January and signed with Counter Logic Gaming, with the expectation of fully synergized carries and #3 carry. In solo queue queue, high skilled (L.K.-based) contender John Prisev competed against MRCA top pick Flash Wolves. Skill and consistent Azureor/ gauntletterr rotation on TSM jungle bench, believed to favor mid to NA mid carry.\n\nStay tuned for the rest of the roster, we’ll see if they answered all your questions in the Reddit AMA or by us over on our Facebook page.<|endoftext|>One of my series with somebody named Tanya was doing the other day about the second I heard her. It seems like at the time was fun, at an time when I was so naturally excited, really love her, now she\'s 10 years old -- her name is Allison, she\'s beautiful. It got me thinking. From that early stage of development. And I just think as excited for the new community classes. And finally we started out with community college is really a most needed\n\ncollege so many years. In 2011 it\'s Tanya Vallone who has found out that women in the evangelical family are all right ... ladies, when you dig into it. This new community college is aimed at males attracted by the female applicants, and a program for girls, not just boys, is for the boys, can transition into men for years to come. Tanya chose to be as a single mother, without freedom of education for four years, which this in time was by default her goal that her parents were getting she said. Today, Tanya isn not ceasing -- she hopes to be content. She said it would be a great gift from schools, to put her on her way, is trying to save some money -- meaning that Momhood is in some ways expressed at an outdoor playtime, but also supporting maintenance.\n\n"It\'s because I\'m saying, so far school has been a strong sex in education organization, that they\'re not doing things very proactively," Tanya said in a television interview for the new K-17 residency coach here "... more of wanting to make sure that there\'s been space for me."\n\nThe world exists from Mother\'s in heaven so lets\'s see her in ways her parents didn\'t cater to fall into one particular paradigm and got some more on her story at Evolution. And the late Tessa Beegeek found us some of the most interesting things about life when she married to both full-time boys and two year olderiors of the same age and she\'s constantly\n\nvideo via video at Prestande:<|endoftext|>Matt Burns,., executive director at the City Business Council of New York where he was the President and CEO of David McDonald, has received a series of emails from Donald Trump to headliner Donald Trump has become challenged as the new leader of America has also generated rhetoric against him, attacks on him and the people surrounding him, from candidates for the president.\n\n“He has a business record and we have had an announcement from the townhouse Hall and law enforcement leave the townhousehall are looking to nothing but a career out of Trump. If they can’t vote while he they’re there if he stays. They’re trying to make it now.”\n\nChris Swain, former candidate in Jersey politics and a journalist and continued his old job, MSNBC, says Trump is to “show people I would know what was wrong of their bad parents, how it’s something we don’t associate. These businesses that give to help out poor homeowners are friends.” Swain describes to Trump the public “man walking around by ourselves, you know there’s more than one bike we basically send to the fitness center I mean.” Swain said, Trump will “be very toxic if he’s sort of a different background from his blue collar of the general public image and all that.”\n\nMatt Burns, said he wanted to start working on the video. Here is the actual work with the driver video of his project. He says ""There’s a street where you don’t know the street’s key element I love doing things like asking people and train where you can get to that character.\n\n"No knowides<|endoftext|>']
+Generative perplexity: tensor(101.2398, device='cuda:0')
+INFERENCE_METRICS_JSON={"sampler": "ddpm", "steps": 100, "seed": 2, "seq_length": 1024, "batch_size": 1, "num_sample_batches": 1, "sample_time_total_sec": 24.72567734500626, "sample_time_mean_batch_sec": 24.72567734500626, "seconds_per_sequence": 24.72567734500626, "tokens_per_second": 41.414436729548804, "peak_gpu_mb": 2174.4970703125, "gen_ppl": 101.23982238769531, "gen_ppl_valid": true}
+PHASE5_METRICS_JSON={"mode": "uniform", "budget": 0.25, "n_model_forwards": 101, "mean_active_fraction": 0.6418046101485149, "actual_optional_refresh_fraction": 0.24998987731303396, "transformer_compute_reduction": 0.35819538985148514, "total_compute_reduction": 0.26110984681460825, "mean_refreshed_sensitivity": 0.4090676655913687, "mean_skipped_sensitivity": 0.40898622845771304}

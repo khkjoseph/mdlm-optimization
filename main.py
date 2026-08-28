@@ -383,8 +383,67 @@ def generate_samples(config, logger, tokenizer):
         "Run Phase 3 and Phase 4 separately."
     )
 
-  
+  phase5 = None
 
+  if os.environ.get(
+      "MDLM_PHASE5",
+      "0"
+  ) == "1":
+
+      from scripts.phase5_budgeted_refresh import (
+          BudgetedSensitivityRefresh
+      )
+
+      phase5 = BudgetedSensitivityRefresh(
+          diffusion_model=model,
+
+          num_steps=config.sampling.steps,
+
+          mode=os.environ.get(
+              "MDLM_PHASE5_MODE",
+              "uniform",
+          ),
+
+          budget=float(
+              os.environ.get(
+                  "MDLM_PHASE5_BUDGET",
+                  "0.25",
+              )
+          ),
+
+          policy_json=os.environ.get(
+              "MDLM_PHASE5_POLICY_JSON",
+              None,
+          ),
+
+          grace_steps=int(
+              os.environ.get(
+                  "MDLM_PHASE5_GRACE_STEPS",
+                  "1",
+              )
+          ),
+
+          trace_csv=os.environ.get(
+              "MDLM_PHASE5_TRACE_CSV",
+              None,
+          ),
+      )
+
+      phase5.install()
+
+
+  if phase5 is not None:
+
+    if (
+        phase4 is not None
+        or phase3a_reuse is not None
+        or phase3b_reuse is not None
+    ):
+
+        raise RuntimeError(
+            "Phase 5 must run without "
+            "Phase 3/4 interventions."
+        )
   if config.eval.disable_ema:
     logger.info('Disabling EMA.')
     model.ema = None
@@ -555,6 +614,16 @@ def generate_samples(config, logger, tokenizer):
 
     phase4.remove()
 
+  if phase5 is not None:
+
+    print(
+        "PHASE5_METRICS_JSON="
+        + json.dumps(
+            phase5.summary()
+        )
+    )
+
+    phase5.remove()
   
 
   return text_samples
